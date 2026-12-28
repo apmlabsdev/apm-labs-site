@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>APM Labs — Local-First Developer Tools</title>
-  <meta name="description" content="Independent software studio building offline-first developer tools and Chrome extensions: GhostKey &amp; UmbraMail. Zero telemetry, verifiable builds." />
+  <meta name="description" content="Independent software studio building offline-first developer tools and Chrome extensions: GhostKey, Usual &amp; UmbraMail. Zero telemetry, verifiable builds." />
   <meta name="theme-color" content="#09090b" />
   <link rel="canonical" href="https://apmlabs.dev/" />
   <link rel="shortcut icon" href="/favicon.ico" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://apmlabs.dev/" />
   <meta property="og:title" content="APM Labs — Local-First Developer Tools" />
-  <meta property="og:description" content="Independent software studio building offline-first developer tools and Chrome extensions: GhostKey &amp; UmbraMail. Zero telemetry, verifiable builds." />
+  <meta property="og:description" content="Independent software studio building offline-first developer tools and Chrome extensions: GhostKey, Usual &amp; UmbraMail. Zero telemetry, verifiable builds." />
   <meta property="og:image" content="https://apmlabs.dev/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -46,7 +46,8 @@
           "https://github.com/apmlabsdev",
           "https://www.youtube.com/@APMLabs_gg",
           "https://www.tiktok.com/@apm.labs",
-          "https://ghostkey.apmlabs.dev/"
+          "https://ghostkey.apmlabs.dev/",
+          "https://github.com/apmlabsdev/usual"
         ]
       }
     ]
@@ -61,8 +62,18 @@
     .products article { display: flex; flex-direction: column; } .products h2 { margin-top: 0; } .products .win { margin-top: 28px; } .products h2 a { color: inherit; text-decoration: none; } .products p { margin-top: 12px; max-width: 32em; } .products .row + .win + .note { margin-top: 16px; } .products .row { margin-top: 24px; }
     .products { border-top: 1px solid var(--line); padding-top: 36px; } .products .win { height: 360px; display: flex; flex-direction: column; } .products .split, .products .env { flex: 1; } .products .mail { height: 100%; padding: 42px 20px 0; } .products .mail strong { margin-top: 18px; } .products .mail em { margin-top: 14px; }
     .products .stage { flex: 1; } .products .faces svg { width: 100%; } .products .call .stage { grid-template-columns: minmax(0, 1fr) 62px; } .products .win-bot { padding: 8px 18px; }
-    @media (max-width: 960px) { .home-head, .products { grid-template-columns: minmax(0, 1fr); } .home-head { padding: 28px 0 40px; } }
-    @media (max-width: 600px) { .products .call { height: auto; } .products .call .stage { grid-template-columns: minmax(0, 1fr); } }
+    @media (min-width: 961px) { .products > article:not(.wide-card) > p:first-of-type { min-height: 6.4em; } }
+    .products .us { height: auto; min-height: 360px; }
+    .products .us-body { flex: 1; padding: 14px 16px; background: #16161b; display: grid; align-content: center; gap: 8px; }
+    .products .us-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; background: #1e1e25; border: 1px solid var(--line); border-radius: 9px; padding: 9px 12px; font-size: 14.5px; }
+    .products .us-row b { color: var(--text); font-weight: 650; } .products .us-row small { display: block; color: var(--muted); font-size: 13px; margin-top: 1px; }
+    .products .us-stat { text-align: right; flex: none; font-variant-numeric: tabular-nums; } .products .us-stat strong { display: block; color: #7cb3ff; font-size: 14.5px; } .products .us-stat span { display: block; color: var(--muted); font-size: 12.5px; }
+    .products .us-ask { border-color: #f59e0b55; background: #231e14; } .products .us-ask b { color: #fcd34d; }
+    .products .us:has(input:not(:checked)) .us-base, .products .us:has(input:not(:checked)) .us-ask { display: none; }
+    .products .wide-card { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 24px 48px; align-items: start; border-top: 1px solid var(--line); padding-top: 40px; }
+    .products .wide-card .win { margin-top: 0; }
+    @media (max-width: 960px) { .home-head, .products, .products .wide-card { grid-template-columns: minmax(0, 1fr); } .home-head { padding: 28px 0 40px; } .products .wide-card { padding-top: 0; border-top: 0; } }
+    @media (max-width: 600px) { .products .call, .products .us { height: auto; min-height: 0; } .products .call .stage { grid-template-columns: minmax(0, 1fr); } .products .us-row { flex-direction: column; gap: 4px; } .products .us-stat { text-align: left; } }
   </style>
 </head>
 <body>
@@ -73,6 +84,7 @@
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
         <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
         <a href="/umbramail/">UmbraMail</a>
         <a href="/#free">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
@@ -83,7 +95,7 @@
     <main id="main">
       <div class="home-head">
         <h1>Small, fast tools that stay on your machine.</h1>
-        <p class="lead">GhostKey hides common API keys while you share your screen. UmbraMail shows your email in dark mode before you send it.</p>
+        <p class="lead">GhostKey hides common API keys while you share your screen. Usual tells you when a program uses more than it normally does. UmbraMail shows your email in dark mode before you send it.</p>
       </div>
 
       <section class="products" id="products" aria-label="Products">
@@ -109,9 +121,35 @@
         </article>
 
         <article>
-          <h2><a href="/umbramail/">UmbraMail</a></h2>
-          <p>For people who send email campaigns. It shows your email the way dark mode inboxes may show it, finds logos that disappear, and repairs them.</p>
-          <div class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a><a class="btn quiet" href="/umbramail/">See how it works</a></div>
+          <h2><a href="/usual/">Usual</a></h2>
+          <p>For anyone wondering why their computer feels slow today. It learns what each app normally uses on your machine and tells you, in plain words, what is different.</p>
+          <div class="row"><a class="btn" href="/usual/">See how it works</a><a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></div>
+          <div class="win us">
+            <div class="us-body">
+              <div class="us-row">
+                <div><b>Google Chrome <span class="us-base">(34 parts)</span></b><small class="us-base">Web browser. Each tab can be a separate process.</small></div>
+                <div class="us-stat"><strong>9.0 GB memory</strong><span class="us-base">usually 2.9 GB</span></div>
+              </div>
+              <div class="us-row">
+                <div><b>OneDrive</b><small class="us-base">Keeps your files in step with Microsoft's cloud.</small></div>
+                <div class="us-stat"><strong>22% CPU</strong><span class="us-base">usually 1%</span></div>
+              </div>
+              <div class="us-row us-ask">
+                <div><b>Worth a look</b><small>Node.js has been running for 3 days and uses 1.2 GB. Still need it?</small></div>
+              </div>
+            </div>
+            <div class="win-bot"><label class="switch"><input type="checkbox" checked /><span>Compare with usual</span></label><span>Sample numbers</span></div>
+          </div>
+          <p class="note">Windows, macOS and Linux. Free and open source under MIT, with zero network code tested on every commit. The comparison starts after 3 days of local history.</p>
+        </article>
+
+        <article class="wide-card">
+          <div>
+            <h2><a href="/umbramail/">UmbraMail</a></h2>
+            <p>For people who send email campaigns. It shows your email the way dark mode inboxes may show it, finds logos that disappear, and repairs them.</p>
+            <div class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a><a class="btn quiet" href="/umbramail/">See how it works</a></div>
+            <p class="note">A Chrome extension. Free, no account, and your emails are not uploaded.</p>
+          </div>
           <div class="win">
             <div class="split">
               <div class="mail"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg><strong>Early access is open until Sunday</strong>Your member price is already in the cart.<br /><em>Shop now</em></div>
@@ -122,7 +160,6 @@
             </div>
             <div class="win-bot"><label class="switch"><input type="checkbox" /><span>Repair the logo</span></label><span>Drag to compare</span></div>
           </div>
-          <p class="note">A Chrome extension. Free, no account, and your emails are not uploaded.</p>
         </article>
       </section>
 
@@ -146,8 +183,8 @@
         <h2>What you can count on</h2>
         <div class="facts">
           <div><h3>They work without us</h3><p>The apps run on your computer and have no telemetry. Paid licenses are checked offline, so nothing stops working if our servers do.</p></div>
-          <div><h3>You can check</h3><p>Every GhostKey release has public SHA-256 checksums, a VirusTotal scan, and a command that shows it has no network code.</p></div>
-          <div><h3>You pay once</h3><p>UmbraMail is free. GhostKey keeps a free version after the trial, and Pro is a single payment, not a subscription.</p></div>
+          <div><h3>You can check</h3><p>Every GhostKey release has public SHA-256 checksums, a VirusTotal scan, and a command that shows it has no network code. Usual is MIT open source, built by GitHub with attestations, and tested offline on every commit.</p></div>
+          <div><h3>You pay once</h3><p>Usual and UmbraMail are free. GhostKey keeps a free version after the trial, and Pro is a single payment, not a subscription.</p></div>
         </div>
       </section>
     </main>
@@ -156,6 +193,7 @@
       <span>&copy; 2026 <a href="/">APM Labs</a></span>
       <nav aria-label="More">
         <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
         <a href="/umbramail/">UmbraMail</a>
         <a href="/tools/dark-mode-logo/">Logo fixer</a>
         <a href="/tools/email-check/">Email size check</a>
