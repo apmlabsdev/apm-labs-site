@@ -22,7 +22,45 @@
   <meta property="og:image:alt" content="A dark logo that disappears on a dark background, next to the repaired logo" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Outlook Dark Mode: Email Background Still White, or the Wrong Color", "description": "Why an email background stays white or changes color in Outlook dark mode. How to switch it as a reader, and the CSS that fixes it when you send the email.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "mainEntityOfPage": "https://apmlabs.dev/guides/outlook-dark-mode-email-background/", "image": "https://apmlabs.dev/assets/og-umbramail.png", "author": {"@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/"}, "publisher": {"@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Outlook Dark Mode: Email Background Still White, or the Wrong Color",
+      "description": "Why an email background stays white or changes color in Outlook dark mode. How to switch it as a reader, and the CSS that fixes it when you send the email.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-29",
+      "mainEntityOfPage": "https://apmlabs.dev/guides/outlook-dark-mode-email-background/",
+      "image": "https://apmlabs.dev/assets/og-umbramail.png",
+      "author": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" },
+      "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "APM Labs", "item": "https://apmlabs.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "UmbraMail", "item": "https://apmlabs.dev/umbramail/" },
+        { "@type": "ListItem", "position": 3, "name": "Outlook Dark Mode Email Background", "item": "https://apmlabs.dev/guides/outlook-dark-mode-email-background/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I override colors in Outlook.com dark mode?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Outlook.com and new Outlook add [data-ogsb] and [data-ogsc] attributes to recolored elements, allowing CSS selectors like [data-ogsb] .card and [data-ogsc] .card p with !important." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does classic Outlook for Windows support dark mode CSS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. With the Black Office theme, classic Outlook for Windows ignores both @media (prefers-color-scheme: dark) and [data-ogsc] attributes, so choose colors with safe contrast and outlined PNG logos." }
+        }
+      ]
+    }
+  ]
+}
 </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />
@@ -113,8 +151,8 @@
         <li>If your readers use classic Outlook, look at it there too, with the Black theme.</li>
       </ol>
       <p>To catch most problems before that, UmbraMail shows an email the way five inboxes may show it in dark mode, inside Chrome. It is a simulation, so keep the real test as the last step. UmbraMail is free, and made by APM Labs, who also wrote this page.</p>
-      <p class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a> <a class="btn quiet" href="/tools/email-check/">Check the email's size</a></p>
-      <p class="note">Checked on 22 December 2026. Related: <a href="/guides/logo-invisible-gmail-dark-mode/">why your logo is invisible in Gmail dark mode</a>.</p>
+      <p class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a> <a class="btn quiet" href="/tools/email-dark-mode-css/">Dark mode CSS generator</a> <a class="btn quiet" href="/tools/email-check/">Check email size</a></p>
+      <p class="note">Checked on 29 December 2026. Related: <a href="/guides/logo-invisible-gmail-dark-mode/">why your logo is invisible in Gmail dark mode</a> · <a href="/tools/email-dark-mode-css/">email dark mode CSS support matrix</a>.</p>
     </main>
 
     <footer class="foot">

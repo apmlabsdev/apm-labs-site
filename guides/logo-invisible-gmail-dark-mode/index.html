@@ -24,23 +24,42 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Why is my email logo invisible in Gmail dark mode?",
-  "description": "Gmail darkens your email background but not your logo file. How each email client behaves, how to check, and four fixes with their drawbacks.",
-  "mainEntityOfPage": "https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/",
-  "image": "https://apmlabs.dev/assets/og-card.png",
-  "datePublished": "2026-12-22",
-  "dateModified": "2026-12-22",
-  "author": {
-    "@type": "Organization",
-    "name": "APM Labs",
-    "url": "https://apmlabs.dev/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "APM Labs",
-    "url": "https://apmlabs.dev/"
-  }
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Why is my email logo invisible in Gmail dark mode?",
+      "description": "Gmail darkens your email background but not your logo file. How each email client behaves, how to check, and four fixes with their drawbacks.",
+      "mainEntityOfPage": "https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/",
+      "image": "https://apmlabs.dev/assets/og-logo.png",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-29",
+      "author": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" },
+      "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "APM Labs", "item": "https://apmlabs.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "UmbraMail", "item": "https://apmlabs.dev/umbramail/" },
+        { "@type": "ListItem", "position": 3, "name": "Why Is My Email Logo Invisible in Gmail Dark Mode?", "item": "https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my dark PNG logo disappear in Gmail dark mode?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Gmail mobile apps turn white email backgrounds dark, but generally do not repaint pixels inside a PNG logo. Dark artwork on a transparent PNG ends up sitting on a dark background." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does @media (prefers-color-scheme: dark) swap logos in Gmail?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Gmail ignores the dark mode media query, so a CSS logo swap alone will not help there. Add a light outline or solid light pill directly to the default PNG file." }
+        }
+      ]
+    }
+  ]
 }
   </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
@@ -190,6 +209,8 @@
       <h2 id="free-tools">Free tools</h2>
       <ul>
         <li><a href="/tools/dark-mode-logo/">Dark Mode Logo Fixer</a>: add a halo or a pill to your logo in the browser. Nothing is uploaded.</li>
+        <li><a href="/tools/email-dark-mode-css/">Email Dark Mode CSS Support Matrix &amp; Generator</a>: check which clients support <code>prefers-color-scheme</code> and <code>[data-ogsc]</code>, and generate copy-ready dark mode CSS.</li>
+        <li><a href="/tools/email-check/">Email Size Checker</a>: verify your email stays under Gmail&rsquo;s 102 KB clipping limit.</li>
         <li><a href="/umbramail/">UmbraMail</a>: a free Chrome extension that simulates dark mode email clients and flags logos that may vanish.</li>
       </ul>
 

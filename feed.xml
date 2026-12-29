@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>APM Labs — Releases, Free Tools &amp; Guides</title>
+  <subtitle>Fast, local-first developer utilities and browser extensions. Zero telemetry, verifiable builds.</subtitle>
+  <link href="https://apmlabs.dev/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://apmlabs.dev/" rel="alternate" type="text/html" />
+  <id>https://apmlabs.dev/</id>
+  <updated>2026-12-29T18:55:00Z</updated>
+  <author>
+    <name>APM Labs</name>
+    <uri>https://apmlabs.dev/</uri>
+  </author>
+
+  <entry>
+    <title>Free Tool: .env to .env.example Generator (100% Local)</title>
+    <link href="https://apmlabs.dev/tools/env-example/" />
+    <id>https://apmlabs.dev/tools/env-example/</id>
+    <updated>2026-12-29T18:55:00Z</updated>
+    <summary>Strip API keys, PEM private keys, and database credentials from a .env file locally in your browser while preserving comments and safe defaults.</summary>
+  </entry>
+
+  <entry>
+    <title>Free Tool: Email Dark Mode CSS Support Matrix &amp; Code Generator</title>
+    <link href="https://apmlabs.dev/tools/email-dark-mode-css/" />
+    <id>https://apmlabs.dev/tools/email-dark-mode-css/</id>
+    <updated>2026-12-29T18:55:00Z</updated>
+    <summary>Interactive matrix of prefers-color-scheme and Outlook [data-ogsc] support across 9 major email clients plus a WCAG-checked dark mode CSS generator.</summary>
+  </entry>
+
+  <entry>
+    <title>Usual v0.2.1 — macOS &amp; Linux Builds, Local Baseline Resource Monitor</title>
+    <link href="https://apmlabs.dev/usual/" />
+    <id>https://apmlabs.dev/changelog/#usual-v0.2.1</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Free, MIT open-source desktop and CLI monitor that learns what each program normally uses and highlights unusual CPU, memory, and GPU usage with zero network code.</summary>
+  </entry>
+
+  <entry>
+    <title>GhostKey v0.4.0 — Experimental Safe Screen &amp; Offline Editor Shield</title>
+    <link href="https://ghostkey.apmlabs.dev/" />
+    <id>https://apmlabs.dev/changelog/#ghostkey-v0.4.0</id>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <summary>Hide common API keys live in VS Code, Cursor, Windsurf, JetBrains, Visual Studio, and Neovim while screen sharing, plus an experimental safe screen on Windows.</summary>
+  </entry>
+
+  <entry>
+    <title>Free Tool: HAR File Cleaner (Strip Cookies &amp; Tokens Locally)</title>
+    <link href="https://ghostkey.apmlabs.dev/har-cleaner" />
+    <id>https://ghostkey.apmlabs.dev/har-cleaner</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Remove session cookies, authorization headers, tokens, and passwords from HAR network captures locally in your browser before sending them to support.</summary>
+  </entry>
+
+  <entry>
+    <title>Guide: Why Is My Email Logo Invisible in Gmail Dark Mode?</title>
+    <link href="https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/" />
+    <id>https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Client-by-client breakdown of why dark PNG logos vanish in dark mode inboxes and four practical ways to fix them.</summary>
+  </entry>
+</feed>
