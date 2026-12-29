@@ -10,6 +10,8 @@
 
 ## Free Browser Tools (100% Client-Side, No Uploads)
 
+- [.env to .env.example Generator](https://apmlabs.dev/tools/env-example/): Strip API keys, PEM blocks, and database credentials from a `.env` file locally in your browser while preserving comments and safe defaults.
+- [Email Dark Mode CSS Support Matrix & Generator](https://apmlabs.dev/tools/email-dark-mode-css/): Interactive reference for dark mode CSS support across 9 email clients plus a WCAG-checked CSS generator (`prefers-color-scheme` and Outlook `[data-ogsc]`).
 - [Dark Mode Logo Fixer](https://apmlabs.dev/tools/dark-mode-logo/): Add a white outline to a dark PNG logo so it stays readable in light and dark email inboxes.
 - [Email Size Checker](https://apmlabs.dev/tools/email-check/): Check if Gmail will clip your HTML email at 102 KB, see what makes it heavy, and inspect broken links and images.
 - [Mask API Keys Before You Paste](https://ghostkey.apmlabs.dev/mask): Replace API keys and passwords in logs, configs, or code with readable placeholders locally in your browser, and restore them later.

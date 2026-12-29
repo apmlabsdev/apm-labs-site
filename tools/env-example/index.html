@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- The only connections this page may open are the two visit counters. assets/stats.js never reads what is typed or opened here. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src https://cloudflareinsights.com https://stats.apmlabs.dev; form-action 'none'; base-uri 'none'" />
+  <title>.env to .env.example Generator: Strip Secrets Locally | APM Labs</title>
+  <meta name="description" content="Convert a .env file into a clean .env.example in your browser. Strips API keys, passwords, PEM keys and database credentials while keeping comments and safe defaults. No upload." />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="canonical" href="https://apmlabs.dev/tools/env-example/" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+  <link rel="apple-touch-icon" href="/favicon-192.png" />
+  <meta property="og:site_name" content="APM Labs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://apmlabs.dev/tools/env-example/" />
+  <meta property="og:title" content=".env to .env.example Generator: Strip Secrets Locally" />
+  <meta property="og:description" content="Convert a .env file into a clean .env.example in your browser. Keeps comments and safe defaults, strips keys and DB passwords. Nothing is uploaded." />
+  <meta property="og:image" content="https://apmlabs.dev/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": ".env to .env.example Generator",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (web browser)",
+        "url": "https://apmlabs.dev/tools/env-example/",
+        "description": "Free client-side converter that strips secrets, API keys, private keys and database passwords from a .env file to produce a clean .env.example without uploading anything.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is my .env file uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All parsing and secret stripping runs locally inside your browser tab, and the page sets a strict Content-Security-Policy connect-src rule blocking external uploads. You can load the page, turn off your Wi-Fi, and it still works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does it handle database connection strings like DATABASE_URL?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Connection strings with embedded credentials (postgres://, mysql://, redis://, mongodb+srv://, amqp://) keep their protocol, port and database path while replacing the username, password and non-local host with safe placeholders."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which variables stay untouched when 'Keep safe defaults' is enabled?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Non-secret configuration such as PORT, NODE_ENV, LOG_LEVEL, AWS_REGION, TZ and localhost URLs without credentials are preserved. Any value matching known key formats (Stripe, OpenAI, Anthropic, AWS, GitHub, JWT, PEM) or high-entropy strings is always stripped."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <style>
+    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 24px; }
+    .checks { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+    .chk { display: inline-flex; align-items: center; gap: 9px; font-size: 15px; color: var(--text); cursor: pointer; min-height: 36px; }
+    .chk input { width: 18px; height: 18px; accent-color: var(--fill); cursor: pointer; }
+    .boxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
+    .boxes > div { display: flex; flex-direction: column; min-width: 0; }
+    .boxes h2 { font-size: 21px; letter-spacing: -.015em; margin-bottom: 10px; }
+    .boxes textarea, .boxes pre { flex: 1; min-height: 360px; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 14.5px/1.6 var(--mono); padding: 14px 16px; }
+    .boxes pre { border-radius: 10px; }
+    .boxes .row { margin-top: 14px; }
+    .drop-wrap { position: relative; display: flex; flex-direction: column; flex: 1; }
+    .drop-wrap.drag textarea { border-color: var(--accent); background: var(--raised); }
+    .file-btn { position: relative; overflow: hidden; }
+    .file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+    mark { background: var(--orange); color: #140700; font-weight: 650; border-radius: 4px; padding: 0 5px; }
+    mark.blank-val { background: #3f3f46; color: #e4e4e7; font-weight: 500; font-style: italic; }
+    @media (max-width: 860px) { .boxes { grid-template-columns: minmax(0, 1fr); } .boxes textarea, .boxes pre { min-height: 240px; } }
+  </style>
+</head>
+<body class="gk">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
+      <nav id="nav" popover aria-label="Main">
+        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
+        <a href="/umbramail/">UmbraMail</a>
+        <a href="/#free" aria-current="page">Free tools</a>
+        <a href="/changelog/" class="wide">Changelog</a>
+        <a href="/contact/" class="wide">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="page-head">
+        <h1>Turn a .env file into .env.example</h1>
+        <p class="lead">Strip API keys, passwords, PEM private keys and database credentials before committing a template to Git. Keeps your comments, variable order and safe defaults. Runs 100% in your browser.</p>
+      </div>
+
+      <div class="controls">
+        <div class="tabs" id="mode" role="group" aria-label="Replacement style">
+          <button type="button" data-mode="placeholders" aria-pressed="true">Readable placeholders</button>
+          <button type="button" data-mode="blank" aria-pressed="false">Blank values (KEY=)</button>
+          <button type="button" data-mode="braces" aria-pressed="false">{{KEY_NAME}}</button>
+        </div>
+        <div class="checks">
+          <label class="chk"><input type="checkbox" id="keep-safe" checked /><span>Keep safe defaults (PORT, NODE_ENV, REGION)</span></label>
+          <label class="chk"><input type="checkbox" id="redact-urls" checked /><span>Keep DB URL structure</span></label>
+          <label class="chk"><input type="checkbox" id="keep-comments" checked /><span>Keep # comments</span></label>
+        </div>
+      </div>
+
+      <div class="boxes">
+        <div>
+          <h2><label for="src">Your .env file</label></h2>
+          <div class="drop-wrap" id="drop-zone">
+            <textarea id="src" class="code" spellcheck="false" autocomplete="off" placeholder="Paste your .env contents here, or drop a .env file. Nothing leaves this tab."></textarea>
+          </div>
+          <div class="row">
+            <label class="btn quiet small file-btn">Open .env file<input type="file" id="file" accept=".env,.txt,.example,text/plain" /></label>
+            <button class="btn quiet small" id="sample" type="button">Show an example</button>
+            <button class="btn quiet small" id="clear" type="button">Clear</button>
+          </div>
+        </div>
+        <div>
+          <h2 id="out-label">Generated .env.example</h2>
+          <pre id="out" tabindex="0" role="region" aria-labelledby="out-label"></pre>
+          <div class="row">
+            <button class="btn small" id="copy" type="button" disabled>Copy .env.example</button>
+            <button class="btn quiet small" id="download" type="button" disabled>Download .env.example</button>
+            <span class="note" id="stats" role="status"></span>
+          </div>
+        </div>
+      </div>
+
+      <section class="block">
+        <h2>Good to know</h2>
+        <div class="facts">
+          <div><h3>What is sent</h3><p>Never your <code>.env</code> file. Everything runs locally in this browser tab, and the page enforces a strict <code>Content-Security-Policy</code> (<code>connect-src</code>) that allows only our cookie-free visit counter. Load the page, go offline, and it still works.</p></div>
+          <div><h3>Database URLs</h3><p>Connection strings like <code>postgres://</code>, <code>mysql://</code>, <code>redis://</code> and <code>mongodb+srv://</code> keep their scheme, port and path while replacing credentials and non-local hostnames with <code>user:CHANGE_ME@your-host</code>.</p></div>
+          <div><h3>Multiline secrets</h3><p>Quoted PEM blocks (<code>-----BEGIN PRIVATE KEY-----</code>) are collapsed cleanly into a single placeholder instead of leaving broken lines behind.</p></div>
+          <div><h3>Double-check before committing</h3><p>Custom internal domains, customer emails or non-standard feature flags may stay if they do not look like secrets. Skim the generated <code>.env.example</code> once before running <code>git add</code>.</p></div>
+        </div>
+        <p style="margin-top:28px">Need to clean something else? <a href="https://ghostkey.apmlabs.dev/mask">Mask keys in logs or code</a> · <a href="https://ghostkey.apmlabs.dev/har-cleaner">Clean a HAR file</a> · <a href="https://ghostkey.apmlabs.dev/api-key-formats">Check an API key prefix</a> · <a href="https://ghostkey.apmlabs.dev/hide-env-from-claude-code">Hide .env from Claude Code and Cursor</a>.</p>
+      </section>
+
+      <section class="block pair">
+        <div>
+          <h2>And while you share your screen?</h2>
+          <p class="lead">GhostKey is our 100% offline desktop app. It masks common API keys right inside VS Code, Cursor, JetBrains, Visual Studio and Neovim during calls — without touching your <code>.env</code> file on disk.</p>
+          <div class="row"><a class="btn" href="https://ghostkey.apmlabs.dev/">See GhostKey</a><a class="btn quiet" href="https://ghostkey.apmlabs.dev/hide-env-while-screen-sharing">Screen-sharing guide</a></div>
+        </div>
+        <div class="win"><div class="env">
+          <div data-n="1"><span><i>NODE_ENV</i>=production</span></div>
+          <div data-n="2"><span><i>STRIPE_SECRET_KEY</i>=<s class="mask">{{STRIPE_KEY_1}}</s></span></div>
+          <div data-n="3"><span><i>OPENAI_API_KEY</i>=<s class="mask">{{OPENAI_KEY_1}}</s></span></div>
+          <div data-n="4"><span><i>PORT</i>=3000</span></div>
+        </div><div class="win-bot"><span>What people on the call see, with GhostKey on</span></div></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>&copy; 2026 <a href="/">APM Labs</a></span>
+      <nav aria-label="More">
+        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
+        <a href="/umbramail/">UmbraMail</a>
+        <a href="/tools/env-example/">.env.example generator</a>
+        <a href="/tools/dark-mode-logo/">Logo fixer</a>
+        <a href="/tools/email-check/">Email size check</a>
+        <a href="/tools/email-dark-mode-css/">Email dark mode CSS</a>
+        <a href="/changelog/">Changelog</a>
+        <a href="https://legal.apmlabs.dev/">Privacy and terms</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="/assets/env-example.js"></script>
+  <script src="/assets/site.js"></script>
+  <script src="/assets/stats.js" defer></script>
+  <!-- Cloudflare Web Analytics: cookie-free page counts. Keep off contact/ and key.html. -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3f60cbfd12bf43cea2790987ca9b02a2"}'></script>
+</body>
+</html>
