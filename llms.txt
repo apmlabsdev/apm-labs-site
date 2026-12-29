@@ -1,0 +1,33 @@
+# APM Labs
+
+> Independent software studio building fast, local-first developer tools and Chrome extensions with zero telemetry and verifiable builds.
+
+## Products
+
+- [GhostKey](https://ghostkey.apmlabs.dev/): 100% offline Rust desktop app and editor companions (VS Code, Cursor, Windsurf, JetBrains, Visual Studio, Neovim) that mask common API keys during screen shares and when pasting into AI chats or Slack.
+- [Usual](https://apmlabs.dev/usual/): Free, MIT open-source desktop and CLI monitor (Windows, macOS, Linux) that learns what each program normally uses on your machine and highlights unusual resource usage. Zero network code.
+- [UmbraMail](https://apmlabs.dev/umbramail/): Free Chrome extension that previews how dark mode inboxes (Gmail, Outlook, Apple Mail) render your emails and repairs dark logos that disappear.
+
+## Free Browser Tools (100% Client-Side, No Uploads)
+
+- [Dark Mode Logo Fixer](https://apmlabs.dev/tools/dark-mode-logo/): Add a white outline to a dark PNG logo so it stays readable in light and dark email inboxes.
+- [Email Size Checker](https://apmlabs.dev/tools/email-check/): Check if Gmail will clip your HTML email at 102 KB, see what makes it heavy, and inspect broken links and images.
+- [Mask API Keys Before You Paste](https://ghostkey.apmlabs.dev/mask): Replace API keys and passwords in logs, configs, or code with readable placeholders locally in your browser, and restore them later.
+- [HAR File Cleaner](https://ghostkey.apmlabs.dev/har-cleaner): Strip cookies, authorization headers, tokens, and passwords from `.har` files locally before sending them to support.
+- [API Key Format Checker](https://ghostkey.apmlabs.dev/api-key-formats): Identify API key prefixes (`sk-`, `AKIA`, `ghp_`, etc.) and see which ones are secret.
+- [Spot the Leak](https://play.apmlabs.dev/play): Daily browser game for developers where you find leaked secrets on a shared screen.
+
+## Technical Guides
+
+- [Why Is My Email Logo Invisible in Gmail Dark Mode?](https://apmlabs.dev/guides/logo-invisible-gmail-dark-mode/)
+- [Outlook Dark Mode: Email Background Still White, or the Wrong Color](https://apmlabs.dev/guides/outlook-dark-mode-email-background/)
+- [Leaked an API Key? What to Do in the First 10 Minutes](https://ghostkey.apmlabs.dev/leaked-api-key)
+- [How to Hide .env From Claude Code and Cursor](https://ghostkey.apmlabs.dev/hide-env-from-claude-code)
+- [How to Hide .env and API Keys While Screen Sharing in VS Code](https://ghostkey.apmlabs.dev/hide-env-while-screen-sharing)
+
+## Studio Links
+
+- [Changelog](https://apmlabs.dev/changelog/)
+- [Contact & Feedback](https://apmlabs.dev/contact/)
+- [Privacy & Terms](https://legal.apmlabs.dev/)
+- [GitHub](https://github.com/apmlabsdev)
