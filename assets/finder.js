@@ -38,6 +38,17 @@
     }
   }
   input.addEventListener('input', update);
+  // Types a few example searches into the empty box, twice. A focus stops it.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const rest = input.placeholder, tries = input.dataset.try.split('|');
+    let at = 0, n = 0, left = tries.length * 2;
+    const timer = setInterval(() => {
+      if (document.activeElement === input || !left) { clearInterval(timer); input.placeholder = rest; return; }
+      n += 1;
+      input.placeholder = tries[at].slice(0, n) || rest;
+      if (n > tries[at].length + 22) { n = 0; at = (at + 1) % tries.length; left -= 1; }
+    }, 70);
+  }
   finder.addEventListener('keydown', e => {
     if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'Escape') {
