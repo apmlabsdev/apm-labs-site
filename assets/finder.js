@@ -7,6 +7,7 @@
   const status = matches.querySelector('[role=status]');
   const shortcuts = document.querySelector('.tasks');
   const aliases = {
+    Wake: 'chatgpt dot webhook inbox mcp feedback classification events plugin',
     GhostKey: 'privacy hide credentials calls screen share api key secrets password',
     Usual: 'performance monitor ram memory usage slow computer processes',
     UmbraMail: 'chrome extension gmail email outlook dark mode',

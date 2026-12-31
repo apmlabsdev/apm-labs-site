@@ -1,0 +1,70 @@
+/* Match the Wake inbox, including the browser's native controls. */
+body[data-paper] {
+  color-scheme: light;
+  --paper: #faf9f3;
+  --ink: #1d201c;
+  --print: var(--ink);
+  --secondary: #595c54;
+  --rule: #d8d8ce;
+  --strong-rule: #797b71;
+  --linen: #fff;
+  --tint: #eeeee6;
+  --signal: #ff602c;
+  --rust: #a3340d;
+  --on-fill: #16170f;
+}
+[data-paper] .top {
+  border-color: var(--line);
+}
+.top nav a[aria-current] {
+  text-decoration-color: var(--signal);
+  text-decoration-thickness: 3px;
+}
+[data-paper] .btn {
+  border-radius: 10px;
+}
+[data-paper] .btn:not(.quiet):hover {
+  background: #ff7546;
+  color: var(--on-fill);
+}
+.wake a:not(.btn):hover {
+  color: var(--ink);
+}
+.wake a:not(.btn) {
+  text-decoration-color: var(--signal);
+}
+.wake h1 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.wake #demo { min-width: 0; }
+.wake .hero h2 {
+  margin-top: 12px;
+  font-size: clamp(26px, 3vw, 40px);
+}
+.wake video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  background: var(--surface);
+}
+.wake video + p { margin-top: 12px; }
+.wake #setup { margin-top: 48px; }
+.wake ol { padding: 0; counter-reset: step; }
+.wake ol li {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 8px 48px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+  counter-increment: step;
+}
+.wake ol h3::before {
+  content: counter(step) ". ";
+  color: var(--accent);
+}
+@media (max-width: 760px) {
+  .wake ol li { grid-template-columns: minmax(0, 1fr); }
+}

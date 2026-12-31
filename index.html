@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>APM Labs | Local developer tools and email previews</title>
-  <meta name="description" content="Explore GhostKey for API key masking, Usual for local resource monitoring, and UmbraMail for dark mode email previews. Try free browser tools from APM Labs." />
+  <title>APM Labs | Developer tools, email previews and Dot webhooks</title>
+  <meta name="description" content="Explore GhostKey for API key masking, Usual for resource monitoring, UmbraMail for dark mode previews and Wake for ChatGPT Dot webhooks." />
   <meta name="theme-color" content="#09090b" />
   <meta name="msvalidate.01" content="164BC2FEB1389E7E41E1610CB9C02FCB" />
   <meta name="business-profile-verification" content="JziZ7w2j1edOJVJPYuDqMjLgOlMcOjbBqCdWf8XLhq0">
@@ -19,14 +19,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://apmlabs.dev/" />
   <meta property="og:title" content="APM Labs | Local-First Developer Tools" />
-  <meta property="og:description" content="Independent software studio building offline-first developer tools and Chrome extensions: GhostKey, Usual &amp; UmbraMail. Zero telemetry, verifiable builds." />
+  <meta property="og:description" content="Explore GhostKey for API key masking, Usual for resource monitoring, UmbraMail for dark mode previews and Wake for ChatGPT Dot webhooks." />
   <meta property="og:image" content="https://apmlabs.dev/assets/og-card.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="GhostKey and UmbraMail, two small tools by APM Labs" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="APM Labs — Local-First Developer Tools" />
-  <meta name="twitter:description" content="Fast, local-first developer utilities and browser extensions. Zero telemetry, verifiable builds." />
+  <meta name="twitter:description" content="Explore GhostKey for API key masking, Usual for resource monitoring, UmbraMail for dark mode previews and Wake for ChatGPT Dot webhooks." />
   <meta name="twitter:image" content="https://apmlabs.dev/assets/og-card.png" />
   <script type="application/ld+json">
   {
@@ -56,6 +56,13 @@
             "name": "UmbraMail",
             "url": "https://apmlabs.dev/umbramail/",
             "item": { "@id": "https://apmlabs.dev/umbramail/#software" }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Wake",
+            "url": "https://apmlabs.dev/wake/",
+            "item": { "@id": "https://apmlabs.dev/wake/#software" }
           }
         ]
       },
@@ -73,7 +80,7 @@
         "url": "https://apmlabs.dev/",
         "logo": "https://apmlabs.dev/favicon-192.png",
         "email": "support@apmlabs.dev",
-        "description": "Independent software studio building fast, local-first developer utilities and browser extensions.",
+        "description": "Independent software studio building developer tools, browser extensions and Wake, a webhook inbox for ChatGPT Dot.",
         "sameAs": [
           "https://github.com/apmlabsdev",
           "https://www.youtube.com/@APMLabs_gg",
@@ -126,6 +133,7 @@
         <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
         <a href="/usual/">Usual</a>
         <a href="/umbramail/">UmbraMail</a>
+        <a href="/wake/">Wake</a>
         <a href="/#free">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
@@ -134,7 +142,7 @@
 
     <main id="main">
       <div class="home-head">
-        <h1>Small tools. <span>Local by design.</span></h1>
+        <h1>Small tools. <span>For developers.</span></h1>
         <div class="finder" role="search" hidden>
           <label class="search-bar">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
@@ -220,6 +228,15 @@
             <div class="win-bot"><label class="switch"><input type="checkbox" /><span>Repair the logo</span></label><span>Drag to compare</span></div>
           </div>
         </article>
+        <article class="feature">
+          <div class="pitch">
+            <h2><a href="/wake/">Wake</a></h2>
+            <p>Send a webhook to ChatGPT Dot and read the result in a private inbox, even with the chat closed.</p>
+            <div class="row"><a class="btn" href="/wake/">See how Wake works</a><a class="btn quiet" href="https://wake.apmlabs.dev/">Open Wake</a></div>
+            <p class="note">Free for seven days. Requires Dot and custom MCP plugin access.</p>
+          </div>
+          <a href="/wake/#demo" aria-label="Watch the Wake demo"><img class="wake-preview" src="/assets/wake-inbox-preview.jpg" width="1280" height="720" alt="Wake inbox showing two completed results. Dot classified a dark theme suggestion as a request and a date shift as a bug." loading="lazy" /></a>
+        </article>
       </section>
 
       <section class="block" id="free">
@@ -243,9 +260,9 @@
       <section class="block band" id="principles">
         <h2>What you can count on</h2>
         <div class="facts">
-          <div><h3>They work without us</h3><p>The apps run on your computer and have no telemetry. Paid licenses are checked offline, so nothing stops working if our servers do.</p></div>
+          <div><h3>Where your data goes</h3><p>GhostKey and Usual run on your computer. Wake hosts your inbox and sends subscribed messages to OpenAI. Use test data only.</p></div>
           <div><h3>You can check</h3><p>Every GhostKey release has public SHA-256 checksums, a VirusTotal scan, and a command that shows it has no network code. Usual is MIT open source, built by GitHub with attestations, and tested offline on every commit.</p></div>
-          <div><h3>You pay once</h3><p>Usual and UmbraMail are free. GhostKey keeps a free version after the trial, and Pro is a single payment, not a subscription.</p></div>
+          <div><h3>Pricing</h3><p>Usual and UmbraMail are free. Wake offers a free seven-day beta inbox. GhostKey keeps a free version after the trial, and Pro is a single payment, not a subscription.</p></div>
         </div>
       </section>
     </main>
@@ -256,6 +273,7 @@
         <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
         <a href="/usual/">Usual</a>
         <a href="/umbramail/">UmbraMail</a>
+        <a href="/wake/">Wake</a>
         <a href="/tools/dark-mode-logo/">Logo fixer</a>
         <a href="/tools/email-check/">Email size check</a>
         <a href="/tools/email-dark-mode-css/">Email dark mode CSS</a>

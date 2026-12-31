@@ -475,3 +475,5 @@ html.win {border:0;border-radius:0;overflow:visible;overflow-x:clip}
   [data-cover] .home-head {gap:8px;padding-block:10px}
   .tasks a {padding:0 8px}
 }
+
+.wake-preview {height:auto;border-radius:16px;border:1px solid var(--line)}

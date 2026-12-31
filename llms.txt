@@ -1,12 +1,13 @@
 # APM Labs
 
-> Independent software studio building fast, local-first developer tools and Chrome extensions with zero telemetry and verifiable builds.
+> Independent software studio building developer tools, Chrome extensions and a hosted webhook inbox.
 
 ## Products
 
 - [GhostKey](https://ghostkey.apmlabs.dev/): 100% offline Rust desktop app and editor companions (VS Code, Cursor, Windsurf, JetBrains, Visual Studio, Neovim) that mask common API keys during screen shares and when pasting into AI chats or Slack.
 - [Usual](https://apmlabs.dev/usual/): Free, MIT open-source desktop and CLI monitor (Windows, macOS, Linux) that learns what each program normally uses on your machine and highlights unusual resource usage. Zero network code.
 - [UmbraMail](https://apmlabs.dev/umbramail/): Free Chrome extension that previews how dark mode inboxes (Gmail, Outlook, Apple Mail) render your emails and repairs dark logos that disappear.
+- [Wake](https://apmlabs.dev/wake/): Hosted webhook inbox for ChatGPT Dot. Confirm test events or classify sample feedback with a custom MCP plugin. [Open Wake](https://wake.apmlabs.dev/) for a free seven-day inbox. Subscribed events go to OpenAI. Use test data only.
 
 ## Free Browser Tools (100% Client-Side, No Uploads)
 

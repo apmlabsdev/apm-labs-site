@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wake | Webhook inbox for ChatGPT Dot</title>
+  <meta name="description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
+  <meta name="theme-color" content="#faf9f3" />
+  <link rel="canonical" href="https://apmlabs.dev/wake/" />
+  <link rel="alternate" type="application/atom+xml" title="APM Labs Feed" href="https://apmlabs.dev/feed.xml" />
+  <link rel="icon" href="/assets/wake.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/favicon-192.png" />
+  <meta property="og:site_name" content="APM Labs" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://apmlabs.dev/wake/" />
+  <meta property="og:title" content="Wake | Webhook inbox for ChatGPT Dot" />
+  <meta property="og:description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
+  <meta property="og:image" content="https://apmlabs.dev/assets/wake-inbox-preview.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="Wake inbox showing a bug and a feature request classified by Dot" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wake | Webhook inbox for ChatGPT Dot" />
+  <meta name="twitter:description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
+  <meta name="twitter:image" content="https://apmlabs.dev/assets/wake-inbox-preview.jpg" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/wake.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://apmlabs.dev/wake/#software",
+  "name": "Wake",
+  "url": "https://apmlabs.dev/wake/",
+  "mainEntityOfPage": "https://apmlabs.dev/wake/",
+  "description": "Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "ChatGPT Dot and custom MCP plugin access",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://apmlabs.dev/#studio",
+    "name": "APM Labs",
+    "url": "https://apmlabs.dev/"
+  },
+  "featureList": [
+    "Webhook test acknowledgements",
+    "Feedback classification",
+    "Private inbox with a seven-day expiry"
+  ],
+  "image": "https://apmlabs.dev/assets/wake-inbox-preview.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD",
+    "description": "Seven-day beta inbox",
+    "url": "https://wake.apmlabs.dev/"
+  }
+}
+  </script>
+</head>
+<body data-paper>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
+      <nav id="nav" popover aria-label="Main">
+        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
+        <a href="/umbramail/">UmbraMail</a>
+        <a href="/wake/" aria-current="page">Wake</a>
+        <a href="/#free">Free tools</a>
+        <a href="/changelog/" class="wide">Changelog</a>
+        <a href="/contact/" class="wide">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wake">
+      <section class="hero">
+        <div>
+          <h1><img src="/assets/wake.svg" width="48" height="48" alt="" />Wake</h1>
+          <h2>A webhook inbox for ChatGPT Dot</h2>
+          <p class="lead">Send a test event to a private URL. Dot can confirm receipt or classify feedback with the chat closed. Check the result in your inbox.</p>
+          <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="#setup">Setup guide</a></div>
+          <p class="note">Free for seven days. Requires ChatGPT Dot and access to custom MCP plugins. Use test data only.</p>
+        </div>
+        <div id="demo">
+          <video controls playsinline preload="none" width="1280" height="720" poster="/assets/wake-inbox-preview.jpg" aria-label="Wake demo with sample feedback and shortened waits">
+            <source src="/assets/wake-inbox-demo.mp4" type="video/mp4" />
+            <a href="/assets/wake-inbox-demo.mp4">Download the demo</a>
+          </video>
+          <p class="note">Sample feedback in a live test. The video shortens the waits.</p>
+        </div>
+      </section>
+      <section id="setup">
+        <h2>Connect Wake to Dot</h2>
+        <ol class="facts">
+          <li><h3>Create an inbox</h3><p>Open Wake and choose Create free inbox. Use the same browser throughout setup. It stores the only dashboard key.</p></li>
+          <li><h3>Add Wake Inbox</h3><p>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a>, add a custom MCP server named Wake Inbox. Copy the MCP URL from Wake, choose OAuth with client ID metadata (CIMD) and approve access in your browser.</p></li>
+          <li><h3>Subscribe in Dot</h3><p>Choose Confirm test messages or Classify feedback. Copy the setup prompt from Wake and send it in <a href="https://chatgpt.com/dots/home">Dot</a>. Wait for Listening in Wake.</p></li>
+          <li><h3>Send a test</h3><p>Use the test command in your inbox. Keep the sender URL private. Delivered means OpenAI received the event. Completed means Dot saved a result.</p></li>
+        </ol>
+      </section>
+      <section class="block">
+        <h2>What happens to feedback?</h2>
+        <div class="facts">
+          <div><h3>“My export dates shift back a day.”</h3><p><strong>Bug</strong> · Report export shifts dates back one day.</p></div>
+          <div><h3>“Please add a dark theme.”</h3><p><strong>Request</strong> · Add a dark theme for the dashboard.</p></div>
+        </div>
+      </section>
+      <section class="block">
+        <h2>Limits and privacy</h2>
+        <div class="facts">
+          <div><h3>How much can I send?</h3><p>One active Dot subscription per inbox. Wake accepts up to 100 events over seven days and keeps the latest 20. ChatGPT plan limits apply separately.</p></div>
+          <div><h3>Who receives the messages?</h3><p>Wake stores your events and sends subscribed messages to OpenAI. Use only synthetic test data. Delivery is best effort. Keep critical alerts and personal data out of Wake.</p></div>
+          <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in Wake or delete the inbox early. Remove the plugin separately in ChatGPT. Deletion in Wake cannot recall messages already sent to OpenAI.</p></div>
+        </div>
+        <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a href="mailto:support@apmlabs.dev">Contact support</a></div>
+      </section>
+    </main>
+    <footer class="foot">
+      <span>&copy; 2026 <a href="/">APM Labs</a></span>
+      <nav aria-label="More">
+        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
+        <a href="/usual/">Usual</a>
+        <a href="/umbramail/">UmbraMail</a>
+        <a href="/wake/">Wake</a>
+        <a href="/tools/dark-mode-logo/">Logo fixer</a>
+        <a href="/tools/email-check/">Email size check</a>
+        <a href="/tools/email-dark-mode-css/">Email dark mode CSS</a>
+        <a href="/tools/env-example/">.env.example generator</a>
+        <a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a>
+        <a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a>
+        <a href="/changelog/">Changelog</a>
+        <a href="https://legal.apmlabs.dev/">Privacy and terms</a>
+        <a href="/contact/">Contact</a>
+        <a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="/assets/site.js"></script>
+</body>
+</html>

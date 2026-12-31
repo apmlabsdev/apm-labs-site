@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>APM Labs — Releases, Free Tools &amp; Guides</title>
-  <subtitle>Fast, local-first developer utilities and browser extensions. Zero telemetry, verifiable builds.</subtitle>
+  <subtitle>Developer tools, browser extensions and webhook workflows from APM Labs.</subtitle>
   <link href="https://apmlabs.dev/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://apmlabs.dev/" rel="alternate" type="text/html" />
   <id>https://apmlabs.dev/</id>
-  <updated>2026-12-29T18:55:00Z</updated>
+  <updated>2026-12-31T08:15:49Z</updated>
   <author>
     <name>APM Labs</name>
     <uri>https://apmlabs.dev/</uri>
   </author>
+
+  <entry>
+    <title>Wake beta: webhook inbox for ChatGPT Dot</title>
+    <link href="https://apmlabs.dev/wake/" />
+    <id>https://apmlabs.dev/wake/</id>
+    <updated>2026-12-31T08:15:49Z</updated>
+    <summary>Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access.</summary>
+  </entry>
 
   <entry>
     <title>Free Tool: .env to .env.example Generator (100% Local)</title>
