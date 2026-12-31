@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Usual | See What Is Different About Your Computer Today</title>
-  <meta name="description" content="Free, open-source desktop app for Windows, macOS and Linux that learns what each program normally uses on your machine and shows when something uses more. Zero network code." />
+  <meta name="description" content="Free, open-source app for Windows, macOS and Linux. It learns what each program normally uses and shows when one uses more. Zero network code." />
   <meta name="theme-color" content="#09090b" />
   <link rel="canonical" href="https://apmlabs.dev/usual/" />
   <link rel="shortcut icon" href="/favicon.ico" />
@@ -128,7 +128,7 @@
         <a href="#offline">Offline</a>
         <a href="#cli" class="wide">CLI</a>
         <a href="#faq" class="wide">Questions</a>
-        <a class="btn" href="https://github.com/apmlabsdev/usual/releases/latest" target="_blank" rel="noopener" data-desk="https://apmlabs.dev/usual/">Download</a>
+        <a class="btn" href="#install" data-win="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download</a>
       </nav>
     </header>
 
@@ -138,7 +138,7 @@
           <h1>Which app is slowing you down?</h1>
           <p class="lead">Task Manager and Activity Monitor show what is big. Usual learns what each program normally uses on your machine and tells you, in plain words, when something uses more.</p>
           <div class="row">
-            <a class="btn" href="https://github.com/apmlabsdev/usual/releases/latest" target="_blank" rel="noopener" data-desk="https://apmlabs.dev/usual/">Download, free</a>
+            <a class="btn" href="#install" data-win="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download, free</a>
             <a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a>
           </div>
           <p class="note">Windows, macOS (Apple Silicon and Intel), and Linux. Open source under MIT, no account, and no network code.</p>
@@ -181,7 +181,7 @@
             <li><b>No popups.</b> Say "It's fine", snooze for 24 hours, or mute an app.</li>
           </ul>
         </div>
-        <img class="shot" src="/assets/usual-window.png" alt="The Usual window showing Google Chrome using 9.0 GB memory instead of its usual 2.9 GB, OneDrive using 22% CPU instead of 1%, and two Worth a look questions" width="1480" height="1570" loading="lazy" />
+        <img class="shot" src="/assets/usual-window-top.webp" alt="The Usual window showing Google Chrome using 9.0 GB memory instead of its usual 2.9 GB, OneDrive using 22% CPU instead of 1%" width="1356" height="950" loading="lazy" />
       </section>
 
       <section class="block pair scene" id="cli">
@@ -194,7 +194,7 @@ usual-ctl apps day memory
 usual-ctl history chrome memory day
 usual-ctl summary</code></pre>
         </div>
-        <img class="shot" src="/assets/usual-processor.png" alt="Usual filtered to processor use with the busiest app listed first" width="1480" height="1460" loading="lazy" />
+        <img class="shot" src="/assets/usual-processor-top.webp" alt="Usual filtered to processor use with the busiest app listed first" width="1356" height="843" loading="lazy" />
       </section>
 
       <section class="block" id="offline">
@@ -214,8 +214,8 @@ usual-ctl summary</code></pre>
         <p class="lead">Unzip it anywhere and open it. No installer, no account.</p>
         <ul class="facts gets">
           <li><h3>Windows</h3><p>64-bit. Unzip it and open <code>usual.exe</code>.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download for Windows</a></p></li>
-          <li><h3>macOS</h3><p>Choose the build for your chip.</p><p class="row"><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-arm64.tar.gz">Apple Silicon</a><a class="btn small quiet" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-x64.tar.gz">Intel</a></p></li>
-          <li><h3>Linux</h3><p>64-bit, as a <code>.tar.gz</code> archive.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-linux-x64.tar.gz">Download for Linux</a></p></li>
+          <li><h3>macOS</h3><p>Choose the build for your chip.</p><p class="row"><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-arm64.tar.gz" data-desk="https://apmlabs.dev/usual/">Apple Silicon</a><a class="btn small quiet" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-x64.tar.gz" data-desk="https://apmlabs.dev/usual/">Intel</a></p></li>
+          <li><h3>Linux</h3><p>64-bit, as a <code>.tar.gz</code> archive.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-linux-x64.tar.gz" data-desk="https://apmlabs.dev/usual/">Download for Linux</a></p></li>
         </ul>
         <p class="note" style="margin-top:24px">The files are not signed yet, so Windows or macOS may warn you the first time. You can check the build with the command above, or build it yourself with <code style="white-space:nowrap">cargo build --release</code>.</p>
       </section>
@@ -260,7 +260,7 @@ busy = "While many or large files sync."</code></pre>
         <img src="/assets/usual-icon.png" alt="" width="72" height="72" loading="lazy" />
         <h2>Find out what changed.</h2>
         <p>Free and open source. It needs three days to learn what is usual for you.</p>
-        <div class="row"><a class="btn" href="#install" data-desk="https://apmlabs.dev/usual/">Download, free</a><a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></div>
+        <div class="row"><a class="btn" href="#install" data-win="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download, free</a><a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></div>
       </section>
     </main>
 
