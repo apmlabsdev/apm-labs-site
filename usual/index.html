@@ -172,12 +172,12 @@
       <section class="block pair scene" id="how">
         <div>
           <h2>Compares each app only with itself</h2>
-          <p>Your render took 30 minutes last week and takes 55 today. Usual sits quietly in your system tray, records minute averages for CPU, memory, disk, graphics and video memory, and builds a 14-day baseline strictly on your PC.</p>
+          <p>Your render took 30 minutes last week and takes 55 today. Usual sits in your system tray, records minute averages, and builds a 14-day baseline on your computer.</p>
           <ul class="ticks" style="margin-top:20px">
-            <li><b>Apps, not 300 raw processes:</b> groups Chrome tabs and helper processes on one line, with full paths and publishers one click away</li>
-            <li><b>Plain-English explanations:</b> explains what cryptic background processes actually do</li>
-            <li><b>Worth a look:</b> gently asks about forgotten 3-day Node servers, growing memory leaks, or unsigned programs connected online, without calling anything a virus</li>
-            <li><b>No nag popups:</b> say "It's fine", snooze for 24 hours, or mute noisy tools anytime</li>
+            <li><b>Apps, not 300 processes.</b> Chrome tabs and helpers are one line, with paths and publishers one click away.</li>
+            <li><b>Plain English.</b> It says what a cryptic background process does.</li>
+            <li><b>Worth a look.</b> It asks about forgotten servers, growing memory, or unsigned programs that are online. It never calls anything a virus.</li>
+            <li><b>No popups.</b> Say "It's fine", snooze for 24 hours, or mute an app.</li>
           </ul>
         </div>
         <img class="shot" src="/assets/usual-window.png" alt="The Usual window showing Google Chrome using 9.0 GB memory instead of its usual 2.9 GB, OneDrive using 22% CPU instead of 1%, and two Worth a look questions" width="1480" height="1570" loading="lazy" />
@@ -186,7 +186,7 @@
       <section class="block pair scene" id="cli">
         <div>
           <h2>Desktop window and terminal CLI</h2>
-          <p>Filter by processor, memory, files, graphics or video memory, right now, over the last hour, or over the last 24 hours so you can still see what slowed down a finished export.</p>
+          <p>Filter by processor, memory, files, graphics or video memory: now, over the last hour, or over 24 hours. You can still see what slowed down a finished export.</p>
           <p>Every feature also works from the terminal through <code>usual-ctl</code>, with optional <code>--json</code> output for scripts and status bars:</p>
           <pre style="margin-top:16px"><code>usual-ctl state --json
 usual-ctl apps day memory
@@ -208,20 +208,23 @@ usual-ctl summary</code></pre>
         </div>
       </section>
 
-      <section class="block pair scene" id="install">
-        <div>
-          <h2>Install without admin rights</h2>
-          <p>Download the archive for your system from <a href="https://github.com/apmlabsdev/usual/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>, extract it anywhere, and run it. No installer, no account, and no auto-updater.</p>
-          <ul class="ticks" style="margin-top:16px">
-            <li><b>Windows (x64):</b> <code>usual-windows-x64.zip</code>, run <code>usual.exe</code></li>
-            <li><b>macOS (Apple Silicon &amp; Intel):</b> <code>usual-macos-arm64.tar.gz</code> or <code>usual-macos-x64.tar.gz</code></li>
-            <li><b>Linux (x64):</b> <code>usual-linux-x64.tar.gz</code></li>
-          </ul>
-          <p class="note" style="margin-top:16px">The binaries are not signed or notarized yet, so Windows SmartScreen or macOS Gatekeeper may warn on first launch. You can verify the GitHub build attestation above or compile from source with <code>cargo build --release</code>.</p>
-        </div>
+      <section class="block" id="install">
+        <h2>Install without admin rights</h2>
+        <p class="lead">Unzip it anywhere and open it. No installer, no account.</p>
+        <ul class="facts gets">
+          <li><h3>Windows</h3><p>64-bit. Unzip it and open <code>usual.exe</code>.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip">Download for Windows</a></p></li>
+          <li><h3>macOS</h3><p>Choose the build for your chip.</p><p class="row"><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-arm64.tar.gz">Apple Silicon</a><a class="btn small quiet" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-x64.tar.gz">Intel</a></p></li>
+          <li><h3>Linux</h3><p>64-bit, as a <code>.tar.gz</code> archive.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-linux-x64.tar.gz">Download for Linux</a></p></li>
+        </ul>
+        <p class="note" style="margin-top:24px">The files are not signed yet, so Windows or macOS may warn you the first time. You can check the build with the command above, or build it yourself with <code style="white-space:nowrap">cargo build --release</code>.</p>
+      </section>
+
+      <section class="block pair scene" id="describe">
         <div>
           <h2>Describe an app, no code needed</h2>
-          <p>Most people do not know what <code>RuntimeBroker.exe</code>, <code>mds_stores</code>, or <code>pipewire</code> is. Each app explanation in Usual is a tiny TOML file in the public <a href="https://github.com/apmlabsdev/usual/tree/main/processes" target="_blank" rel="noopener"><code>processes/</code></a> folder:</p>
+          <p>Most people do not know what <code>RuntimeBroker.exe</code>, <code>mds_stores</code>, or <code>pipewire</code> is. Each app explanation in Usual is a tiny TOML file in the public <a href="https://github.com/apmlabsdev/usual/tree/main/processes" target="_blank" rel="noopener"><code>processes/</code></a> folder.</p>
+        </div>
+        <div>
           <pre style="margin-top:16px"><code>match = ["OneDrive.exe"]
 name = "OneDrive"
 maker = "Microsoft"
@@ -251,6 +254,12 @@ busy = "While many or large files sync."</code></pre>
             <p>Usual is published under the MIT license by APM Labs. Anyone can inspect the code, verify that it never talks to the internet, build it from source, or add plain-English descriptions for confusing processes.</p>
           </details>
         </div>
+      </section>
+      <section class="scene close">
+        <img src="/assets/usual-icon.png" alt="" width="72" height="72" loading="lazy" />
+        <h2>Find out what changed.</h2>
+        <p>Free and open source. It needs three days to learn what is usual for you.</p>
+        <div class="row"><a class="btn" href="#install">Download, free</a><a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></div>
       </section>
     </main>
 

@@ -86,10 +86,12 @@
           <p class="note">Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
         </div>
         <div id="demo">
-          <video controls playsinline preload="none" width="1280" height="720" poster="/assets/wake-inbox-preview-030.jpg" aria-label="Wake demo with sample messages and shortened waits">
+          <div class="screenbox">
+          <video playsinline controls preload="none" width="1280" height="720" poster="/assets/wake-inbox-preview-030.jpg" aria-label="Wake demo with sample messages and shortened waits">
             <source src="/assets/wake-inbox-demo-030.mp4" type="video/mp4" />
             <a href="/assets/wake-inbox-demo-030.mp4">Download the demo</a>
           </video>
+          </div>
           <p class="note">Sample messages in a live test. The video shortens the waits.</p>
         </div>
       </section>
@@ -104,9 +106,10 @@
       </section>
       <section class="block">
         <h2>What happens to feedback?</h2>
-        <div class="facts">
-          <div><h3>“My export dates shift back a day.”</h3><p><strong>Bug</strong> · Report export shifts dates back one day.</p></div>
-          <div><h3>“Please add a dark theme.”</h3><p><strong>Request</strong> · Add a dark theme for the dashboard.</p></div>
+        <p class="lead">Two messages from the sample inbox, and what Dot saved.</p>
+        <div class="sorts">
+          <div class="scene"><p class="from">My export dates shift back a day.</p><p class="to"><b>Bug</b> Report export shifts dates back one day.</p></div>
+          <div class="scene"><p class="from">Please add a dark theme.</p><p class="to"><b>Request</b> Add a dark theme for the dashboard.</p></div>
         </div>
       </section>
       <section class="block">
@@ -116,7 +119,12 @@
           <div><h3>Who receives the messages?</h3><p>Wake stores your events and sends subscribed messages to OpenAI. Do not send passwords, payment data or other sensitive data. Delivery is best effort, so do not make Wake the only path for something critical. Read the <a href="https://wake.apmlabs.dev/privacy">privacy policy</a> and <a href="https://wake.apmlabs.dev/terms">terms</a>.</p></div>
           <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in Wake or delete the inbox. Remove the plugin separately in ChatGPT. Deletion in Wake cannot recall messages already sent to OpenAI.</p></div>
         </div>
-        <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a href="mailto:support@apmlabs.dev">Contact support</a></div>
+      </section>
+      <section class="scene close">
+        <img src="/assets/wake.svg" alt="" width="72" height="72" loading="lazy" />
+        <h2>Send your first event.</h2>
+        <p>Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
+        <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="mailto:support@apmlabs.dev">Contact support</a></div>
       </section>
     </main>
     <footer class="foot cols">
