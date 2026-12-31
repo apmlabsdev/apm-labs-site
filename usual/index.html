@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Usual — See What Is Different About Your Computer Today</title>
+  <title>Usual | See What Is Different About Your Computer Today</title>
   <meta name="description" content="Free, open-source desktop app for Windows, macOS and Linux that learns what each program normally uses on your machine and shows when something uses more. Zero network code." />
   <meta name="theme-color" content="#09090b" />
   <link rel="canonical" href="https://apmlabs.dev/usual/" />
@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="APM Labs" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://apmlabs.dev/usual/" />
-  <meta property="og:title" content="Usual — What Is Different About Your Computer Today?" />
+  <meta property="og:title" content="Usual | What Is Different About Your Computer Today?" />
   <meta property="og:description" content="Free, MIT open-source app that compares each program against its own baseline on your computer. No account, no telemetry, no network code." />
   <meta property="og:image" content="https://apmlabs.dev/assets/og-usual.png" />
   <meta property="og:image:width" content="1280" />
@@ -30,6 +30,8 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://apmlabs.dev/usual/#software",
+        "mainEntityOfPage": "https://apmlabs.dev/usual/",
         "name": "Usual",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Windows, macOS, Linux",
@@ -39,7 +41,7 @@
         "license": "https://github.com/apmlabsdev/usual/blob/main/LICENSE",
         "description": "Free, MIT open-source desktop and CLI app that learns what each program normally uses on your machine and highlights what is different. Built in Rust with zero networking code.",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+        "publisher": { "@type": "Organization", "@id": "https://apmlabs.dev/#studio", "name": "APM Labs", "url": "https://apmlabs.dev/" }
       },
       {
         "@type": "FAQPage",
@@ -96,7 +98,7 @@
     @media (max-width: 600px) { .cmd { flex-direction: column; align-items: stretch; } .us-row { flex-direction: column; gap: 4px; } .us-stat { text-align: left; } }
   </style>
 </head>
-<body>
+<body data-paper>
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
@@ -114,7 +116,7 @@
     <main id="main">
       <section class="hero">
         <div>
-          <h1>What is different about your computer today?</h1>
+          <h1>Which app is slowing you down?</h1>
           <p class="lead">Task Manager and Activity Monitor show what is big. Usual learns what each program normally uses on your machine and tells you, in plain words, when something uses more.</p>
           <div class="row">
             <a class="btn" href="https://github.com/apmlabsdev/usual/releases/latest" target="_blank" rel="noopener">Download, free</a>
@@ -183,7 +185,7 @@ usual-ctl summary</code></pre>
           <div><h3>Reads connections, opens none</h3><p>Usual reads the connection table your OS already maintains so it can ask about unsigned apps connected online. It opens no connections itself and saves no addresses.</p></div>
           <div><h3>Local history only</h3><p>Keeps minute detail for up to 2 days and daily summaries for 14 days in your local user folder. No window titles, no command lines, and one button deletes everything.</p></div>
           <div><h3>Verifiable builds</h3><p>Every release archive is built by GitHub Actions directly from the MIT repository. Verify any archive before opening it:</p>
-            <div class="cmd"><pre><code id="attest">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div>
+            <div class="cmd"><pre tabindex="0"><code id="attest">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div>
           </div>
         </div>
       </section>

@@ -275,10 +275,12 @@
   });
 
   ["keep-safe", "keep-comments", "redact-urls"].forEach((id) => $(id).addEventListener("change", render));
-  src.addEventListener("input", render);
+  let latestRead = 0;
+  const edited = () => { latestRead++; render(); };
+  src.addEventListener("input", edited);
 
-  $("sample").addEventListener("click", () => { src.value = SAMPLE; render(); });
-  $("clear").addEventListener("click", () => { src.value = ""; render(); src.focus(); });
+  $("sample").addEventListener("click", () => { src.value = SAMPLE; edited(); });
+  $("clear").addEventListener("click", () => { src.value = ""; edited(); src.focus(); });
 
   copyBtn.addEventListener("click", async () => {
     if (!lastText) return;
@@ -296,25 +298,28 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 
-  if (fileInput) {
-    fileInput.addEventListener("change", async (e) => {
-      const f = e.target.files?.[0];
-      if (!f) return;
-      src.value = await f.text();
+  async function loadFile(file) {
+    if (!file) return;
+    const request = ++latestRead;
+    try {
+      const text = await file.text();
+      if (request !== latestRead) return;
+      src.value = text;
       render();
-    });
+    } catch {
+      if (request === latestRead) statsEl.textContent = "Could not read the file. The input is unchanged.";
+    }
   }
+  fileInput?.addEventListener("change", () => {
+    loadFile(fileInput.files?.[0]);
+    fileInput.value = "";
+  });
 
   const drop = $("drop-zone");
   if (drop) {
     ["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add("drag"); }));
     ["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove("drag"); }));
-    drop.addEventListener("drop", async (e) => {
-      const f = e.dataTransfer?.files?.[0];
-      if (!f) return;
-      src.value = await f.text();
-      render();
-    });
+    drop.addEventListener("drop", (e) => loadFile(e.dataTransfer?.files?.[0]));
   }
 
   render();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>UmbraMail — Fix Invisible Dark-Mode Email Logos in 1 Click</title>
+  <title>UmbraMail | Fix Invisible Dark-Mode Email Logos in 1 Click</title>
   <meta name="description" content="Free Chrome extension that simulates dark mode in Gmail, Outlook and Apple Mail, checks five email apps at once, and repairs logos that disappear." />
   <meta name="theme-color" content="#09090b" />
   <link rel="canonical" href="https://apmlabs.dev/umbramail/" />
@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="APM Labs" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://apmlabs.dev/umbramail/" />
-  <meta property="og:title" content="UmbraMail — Fix Invisible Dark-Mode Email Logos in 1 Click" />
+  <meta property="og:title" content="UmbraMail | Fix Invisible Dark-Mode Email Logos in 1 Click" />
   <meta property="og:description" content="See a simulation of five dark mode email apps inside Chrome and repair logos that disappear with an outline, a badge or CSS. Free." />
   <meta property="og:image" content="https://apmlabs.dev/assets/og-umbramail.png" />
   <meta property="og:image:width" content="1200" />
@@ -29,6 +29,8 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://apmlabs.dev/umbramail/#software",
+        "mainEntityOfPage": "https://apmlabs.dev/umbramail/",
         "name": "UmbraMail",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Chrome, Edge, Brave",
@@ -37,7 +39,7 @@
         "downloadUrl": "https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc",
         "description": "Free local-first Chrome Side Panel extension for checking emails in five simulated dark mode email apps and repairing logos that disappear.",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+        "publisher": { "@type": "Organization", "@id": "https://apmlabs.dev/#studio", "name": "APM Labs", "url": "https://apmlabs.dev/" }
       },
       {
         "@type": "FAQPage",
@@ -83,7 +85,7 @@
     @media (max-width: 600px) { .inboxes { gap: 28px 14px; } .mini .logo { width: 80%; } .mini b { font-size: 15px; } figcaption { font-size: 15px; } .hero .split .mail { padding: 66px 16px 84px; } }
   </style>
 </head>
-<body>
+<body data-paper>
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
@@ -101,15 +103,20 @@
     <main id="main">
       <section class="hero" id="simulator">
         <div>
-          <h1>See your email in dark mode before they do.</h1>
-          <p class="lead">UmbraMail is a free Chrome extension for people who send email campaigns. It shows how Gmail, Outlook and Apple Mail may change your design in dark mode, and repairs logos that disappear.</p>
-          <div class="row">
-            <a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a>
-            <a class="btn quiet" href="/tools/dark-mode-logo/">Just fix one logo</a>
+          <h1>Preview emails in dark mode.</h1>
+          <p class="lead">See how Gmail, Outlook and Apple Mail may change your email. Fix logos that disappear against a dark background.</p>
+          <div class="row mail-actions">
+            <a class="btn logo-tool" href="/tools/dark-mode-logo/">Fix my logo for free</a>
+            <a class="btn extension" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Get the free Chrome extension</a>
           </div>
           <p class="note">No account, and your emails are not uploaded. Also runs in Edge and Brave.</p>
         </div>
         <div class="win">
+          <div class="win-bot mail-controls">
+            <label class="switch"><input type="checkbox" /><span>Show repaired logo</span></label>
+            <span class="logo-before">The dark logo disappears in the dark inbox.</span>
+            <span class="logo-after">A light outline makes the logo visible.</span>
+          </div>
           <div class="split">
               <div class="mail"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg><strong>Early access is open until Sunday</strong>Your member price is already in the cart.<br /><em>Shop now</em></div>
               <div class="mail dark" aria-hidden="true"><svg class="logo" viewBox="0 0 284 44" aria-hidden="true"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg><strong>Early access is open until Sunday</strong>Your member price is already in the cart.<br /><em>Shop now</em></div>
@@ -117,7 +124,6 @@
               <div class="edge"></div><span class="grip" aria-hidden="true">&#8596;</span>
               <input type="range" min="8" max="92" value="50" aria-label="Move between the light and the dark version of the email" />
             </div>
-          <div class="win-bot"><label class="switch"><input type="checkbox" /><span>Repair the logo</span></label><span>Drag the handle to compare.</span></div>
         </div>
       </section>
 

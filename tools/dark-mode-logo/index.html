@@ -308,12 +308,15 @@
       }));
     }
 
+    let latestLoad = 0;
     function loadFile(file) {
       if (!file) return;
+      const request = ++latestLoad;
       fileError.hidden = true;
       const url = URL.createObjectURL(file);
       const img = new Image();
       img.onload = () => {
+        if (request !== latestLoad) { URL.revokeObjectURL(url); return; }
         const scale = Math.min(1, 1400 / Math.max(img.width, img.height));
         const c = document.createElement('canvas');
         c.width = Math.max(1, Math.round(img.width * scale));
@@ -325,7 +328,7 @@
         fileMeta.textContent = `${file.name} (${c.width}×${c.height})`;
         renderAll();
       };
-      img.onerror = () => { URL.revokeObjectURL(url); fileError.hidden = false; };
+      img.onerror = () => { URL.revokeObjectURL(url); if (request === latestLoad) fileError.hidden = false; };
       img.src = url;
     }
 
@@ -335,8 +338,8 @@
     dz.addEventListener('dragover', (e) => { e.preventDefault(); dz.classList.add('drag'); });
     dz.addEventListener('dragleave', () => dz.classList.remove('drag'));
     dz.addEventListener('drop', (e) => { e.preventDefault(); dz.classList.remove('drag'); loadFile(e.dataTransfer.files[0]); });
-    fi.addEventListener('change', (e) => loadFile(e.target.files[0]));
-    document.getElementById('load-sample').addEventListener('click', () => { fi.value = ''; buildSampleLogo(); });
+    fi.addEventListener('change', () => { loadFile(fi.files[0]); fi.value = ''; });
+    document.getElementById('load-sample').addEventListener('click', () => { latestLoad++; fileError.hidden = true; buildSampleLogo(); });
 
     document.querySelectorAll('#mode-pills button').forEach((b) => {
       b.addEventListener('click', () => {
