@@ -7,7 +7,7 @@
 - [GhostKey](https://ghostkey.apmlabs.dev/): 100% offline Rust desktop app and editor companions (VS Code, Cursor, Windsurf, JetBrains, Visual Studio, Neovim) that mask common API keys during screen shares and when pasting into AI chats or Slack.
 - [Usual](https://apmlabs.dev/usual/): Free, MIT open-source desktop and CLI monitor (Windows, macOS, Linux) that learns what each program normally uses on your machine and highlights unusual resource usage. Zero network code.
 - [UmbraMail](https://apmlabs.dev/umbramail/): Free Chrome extension that previews how dark mode inboxes (Gmail, Outlook, Apple Mail) render your emails and repairs dark logos that disappear.
-- [Wake](https://apmlabs.dev/wake/): Hosted webhook inbox for ChatGPT Dot. Confirm test events or classify sample feedback with a custom MCP plugin. [Open Wake](https://wake.apmlabs.dev/) for a free seven-day inbox. Subscribed events go to OpenAI. Use test data only.
+- [Wake](https://apmlabs.dev/wake/): Hosted webhook inbox for ChatGPT Dot. Dot follows your instructions for each event and saves a result. Needs a custom MCP plugin. [Open Wake](https://wake.apmlabs.dev/) for a free inbox with 100 events a month. Subscribed events go to OpenAI. Do not send sensitive data.
 
 ## Free Browser Tools (100% Client-Side, No Uploads)
 

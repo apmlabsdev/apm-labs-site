@@ -5,18 +5,18 @@
   <link href="https://apmlabs.dev/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://apmlabs.dev/" rel="alternate" type="text/html" />
   <id>https://apmlabs.dev/</id>
-  <updated>2026-12-31T08:15:49Z</updated>
+  <updated>2026-12-31T11:10:00Z</updated>
   <author>
     <name>APM Labs</name>
     <uri>https://apmlabs.dev/</uri>
   </author>
 
   <entry>
-    <title>Wake beta: webhook inbox for ChatGPT Dot</title>
+    <title>Wake: webhook inbox for ChatGPT Dot</title>
     <link href="https://apmlabs.dev/wake/" />
     <id>https://apmlabs.dev/wake/</id>
-    <updated>2026-12-31T08:15:49Z</updated>
-    <summary>Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access.</summary>
+    <updated>2026-12-31T11:10:00Z</updated>
+    <summary>Send a webhook to ChatGPT Dot, let it follow your instructions and read the result in Wake. Free inbox with 100 events a month. Needs custom MCP plugin access.</summary>
   </entry>
 
   <entry>

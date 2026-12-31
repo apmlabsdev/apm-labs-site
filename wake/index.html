@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Wake | Webhook inbox for ChatGPT Dot</title>
-  <meta name="description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
+  <meta name="description" content="Send a webhook to ChatGPT Dot, let it follow your instructions and read the result in Wake. Free inbox with 100 events a month. Needs custom MCP plugin access." />
   <meta name="theme-color" content="#09090b" />
   <link rel="canonical" href="https://apmlabs.dev/wake/" />
   <link rel="alternate" type="application/atom+xml" title="APM Labs Feed" href="https://apmlabs.dev/feed.xml" />
@@ -14,15 +14,15 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://apmlabs.dev/wake/" />
   <meta property="og:title" content="Wake | Webhook inbox for ChatGPT Dot" />
-  <meta property="og:description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
-  <meta property="og:image" content="https://apmlabs.dev/assets/wake-inbox-preview.jpg" />
+  <meta property="og:description" content="Send a webhook to ChatGPT Dot, let it follow your instructions and read the result in Wake. Free inbox with 100 events a month. Needs custom MCP plugin access." />
+  <meta property="og:image" content="https://apmlabs.dev/assets/wake-inbox-preview-030.jpg" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="720" />
   <meta property="og:image:alt" content="Wake inbox showing a bug and a feature request classified by Dot" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Wake | Webhook inbox for ChatGPT Dot" />
-  <meta name="twitter:description" content="Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access." />
-  <meta name="twitter:image" content="https://apmlabs.dev/assets/wake-inbox-preview.jpg" />
+  <meta name="twitter:description" content="Send a webhook to ChatGPT Dot, let it follow your instructions and read the result in Wake. Free inbox with 100 events a month. Needs custom MCP plugin access." />
+  <meta name="twitter:image" content="https://apmlabs.dev/assets/wake-inbox-preview-030.jpg" />
   <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/assets/wake.css" />
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
   "name": "Wake",
   "url": "https://apmlabs.dev/wake/",
   "mainEntityOfPage": "https://apmlabs.dev/wake/",
-  "description": "Send a test webhook to ChatGPT Dot, classify feedback and read the result in Wake. Try a free seven-day inbox with custom MCP plugin access.",
+  "description": "Send a webhook to ChatGPT Dot, let it follow your instructions and read the result in Wake. Free inbox with 100 events a month. Needs custom MCP plugin access.",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Any",
   "browserRequirements": "ChatGPT Dot and custom MCP plugin access",
@@ -44,16 +44,16 @@
     "url": "https://apmlabs.dev/"
   },
   "featureList": [
-    "Webhook test acknowledgements",
+    "Your own instructions for each message",
     "Feedback classification",
-    "Private inbox with a seven-day expiry"
+    "Private inbox with 100 events a month"
   ],
-  "image": "https://apmlabs.dev/assets/wake-inbox-preview.jpg",
+  "image": "https://apmlabs.dev/assets/wake-inbox-preview-030.jpg",
   "offers": {
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "USD",
-    "description": "Seven-day beta inbox",
+    "description": "Free inbox, 100 events a month",
     "url": "https://wake.apmlabs.dev/"
   }
 }
@@ -81,16 +81,16 @@
         <div>
           <h1><img src="/assets/wake.svg" width="48" height="48" alt="" />Wake</h1>
           <h2>A webhook inbox for ChatGPT Dot</h2>
-          <p class="lead">Send a test event to a private URL. Dot can confirm receipt or classify feedback with the chat closed. Check the result in your inbox.</p>
+          <p class="lead">Send an event to a private URL. Dot follows the instructions you wrote, even with the chat closed. Read the result in your inbox.</p>
           <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="#setup">Setup guide</a></div>
-          <p class="note">Free for seven days. Requires ChatGPT Dot and access to custom MCP plugins. Use test data only.</p>
+          <p class="note">Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
         </div>
         <div id="demo">
-          <video controls playsinline preload="none" width="1280" height="720" poster="/assets/wake-inbox-preview.jpg" aria-label="Wake demo with sample feedback and shortened waits">
-            <source src="/assets/wake-inbox-demo.mp4" type="video/mp4" />
-            <a href="/assets/wake-inbox-demo.mp4">Download the demo</a>
+          <video controls playsinline preload="none" width="1280" height="720" poster="/assets/wake-inbox-preview-030.jpg" aria-label="Wake demo with sample messages and shortened waits">
+            <source src="/assets/wake-inbox-demo-030.mp4" type="video/mp4" />
+            <a href="/assets/wake-inbox-demo-030.mp4">Download the demo</a>
           </video>
-          <p class="note">Sample feedback in a live test. The video shortens the waits.</p>
+          <p class="note">Sample messages in a live test. The video shortens the waits.</p>
         </div>
       </section>
       <section id="setup">
@@ -98,8 +98,8 @@
         <ol class="facts">
           <li><h3>Create an inbox</h3><p>Open Wake and choose Create free inbox. Use the same browser throughout setup. It stores the only dashboard key.</p></li>
           <li><h3>Add Wake Inbox</h3><p>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a>, add a custom MCP server named Wake Inbox. Copy the MCP URL from Wake, choose OAuth with client ID metadata (CIMD) and approve access in your browser.</p></li>
-          <li><h3>Subscribe in Dot</h3><p>Choose Confirm test messages or Classify feedback. Copy the setup prompt from Wake and send it in <a href="https://chatgpt.com/dots/home">Dot</a>. Wait for Listening in Wake.</p></li>
-          <li><h3>Send a test</h3><p>Use the test command in your inbox. Keep the sender URL private. Delivered means OpenAI received the event. Completed means Dot saved a result.</p></li>
+          <li><h3>Subscribe in Dot</h3><p>Choose a workflow: check the connection, classify feedback or write your own instructions. Copy the setup prompt from Wake and send it in <a href="https://chatgpt.com/dots/home">Dot</a>. Wait for Listening in Wake.</p></li>
+          <li><h3>Send an event</h3><p>Use the button in your inbox, or send an HTTP POST from your app. Keep the sender URL private. Delivered means OpenAI received the event. Completed means Dot saved a result.</p></li>
         </ol>
       </section>
       <section class="block">
@@ -112,9 +112,9 @@
       <section class="block">
         <h2>Limits and privacy</h2>
         <div class="facts">
-          <div><h3>How much can I send?</h3><p>One active Dot subscription per inbox. Wake accepts up to 100 events over seven days and keeps the latest 20. ChatGPT plan limits apply separately.</p></div>
-          <div><h3>Who receives the messages?</h3><p>Wake stores your events and sends subscribed messages to OpenAI. Use only synthetic test data. Delivery is best effort. Keep critical alerts and personal data out of Wake.</p></div>
-          <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in Wake or delete the inbox early. Remove the plugin separately in ChatGPT. Deletion in Wake cannot recall messages already sent to OpenAI.</p></div>
+          <div><h3>How much can I send?</h3><p>One active Dot subscription per inbox. Wake accepts 100 events each calendar month and keeps the latest 20 for up to seven days. An inbox nobody uses for 30 days is deleted. ChatGPT plan limits apply separately.</p></div>
+          <div><h3>Who receives the messages?</h3><p>Wake stores your events and sends subscribed messages to OpenAI. Do not send passwords, payment data or other sensitive data. Delivery is best effort, so do not make Wake the only path for something critical. Read the <a href="https://wake.apmlabs.dev/privacy">privacy policy</a> and <a href="https://wake.apmlabs.dev/terms">terms</a>.</p></div>
+          <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in Wake or delete the inbox. Remove the plugin separately in ChatGPT. Deletion in Wake cannot recall messages already sent to OpenAI.</p></div>
         </div>
         <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a href="mailto:support@apmlabs.dev">Contact support</a></div>
       </section>
