@@ -122,6 +122,7 @@
     @media (max-width: 960px) { .home-head, .products, .products .wide-card { grid-template-columns: minmax(0, 1fr); } .home-head { padding: 28px 0 40px; } .products .wide-card { padding-top: 0; border-top: 0; } }
     @media (max-width: 600px) { .products .call, .products .us { height: auto; min-height: 0; } .products .call .stage { grid-template-columns: minmax(0, 1fr); } .products .us-row { flex-direction: column; gap: 4px; } .products .us-stat { text-align: left; } }
   </style>
+  <noscript><style>.switch, .split input, .split .grip, [data-copy], button.video, .finder { display: none !important; }</style></noscript>
 </head>
 <body data-paper data-cover>
   <a class="skip" href="#main">Skip to content</a>
@@ -237,7 +238,10 @@
             <div class="row"><a class="btn" href="/wake/">See how Wake works</a><a class="btn quiet" href="https://wake.apmlabs.dev/">Open Wake</a></div>
             <p class="note">Free, 100 events a month. Requires Dot and custom MCP plugin access.</p>
           </div>
-          <a href="/wake/#demo" aria-label="Watch the Wake demo"><img class="wake-preview" src="/assets/wake-inbox-preview-030.jpg" width="1280" height="720" alt="Wake inbox showing two completed results. Dot classified a dark theme suggestion as a request and a date shift as a bug." loading="lazy" /></a>
+          <div class="scene bubbles">
+          <p class="from">My export dates shift back a day.</p><p class="to"><b>Bug</b> Report export shifts dates back one day.</p>
+          <p class="from">Please add a dark theme.</p><p class="to"><b>Request</b> Add a dark theme for the dashboard.</p>
+        </div>
         </article>
       </section>
 

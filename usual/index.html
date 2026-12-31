@@ -113,8 +113,9 @@
     .cmd { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
     .cmd pre { flex: 1; margin: 0; }
     @media (max-width: 600px) { .cmd { flex-direction: column; align-items: stretch; } .us-row { flex-direction: column; gap: 4px; } .us-stat { text-align: left; } }
-    body { --light:52 116 240; --paint:linear-gradient(125deg,#a9ceff,#3b82f6 42%,#5b3df0 78%,#b23392); }
+    body[data-paper] { --light:52 116 240; --fill:#2f6df0; --on-fill:#fff; --accent:#8fb8ff; }
   </style>
+  <noscript><style>.switch, .split input, .split .grip, [data-copy], button.video, .finder { display: none !important; }</style></noscript>
 </head>
 <body data-paper>
   <a class="skip" href="#main">Skip to content</a>
@@ -198,8 +199,8 @@ usual-ctl summary</code></pre>
 
       <section class="block" id="offline">
         <h2>It never connects to the internet</h2>
+        <div class="scene zero"><b>0</b><p>network connections opened by Usual. <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">An automated test</a> fails on Windows, macOS and Linux if any networking code appears.</p></div>
         <div class="facts">
-          <div><h3>Zero networking code</h3><p>There is no network client in the binary, and <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">an automated test</a> fails on Windows, macOS and Linux if any appears.</p></div>
           <div><h3>Reads connections, opens none</h3><p>Usual reads the connection table your OS already maintains so it can ask about unsigned apps connected online. It opens no connections itself and saves no addresses.</p></div>
           <div><h3>Local history only</h3><p>Keeps minute detail for up to 2 days and daily summaries for 14 days in your local user folder. No window titles, no command lines, and one button deletes everything.</p></div>
           <div><h3>Verifiable builds</h3><div style="min-width:0"><p>Every release archive is built by GitHub Actions directly from the MIT repository. Verify any archive before opening it:</p>

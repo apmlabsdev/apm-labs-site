@@ -67,7 +67,7 @@
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
         <a href="#setup">Setup</a>
-        <a href="#feedback">Example</a>
+        <a href="#demo">Demo</a>
         <a href="#limits">Limits and privacy</a>
         <a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a>
       </nav>
@@ -81,15 +81,10 @@
           <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="#setup">Setup guide</a></div>
           <p class="note">Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
         </div>
-        <div id="demo">
-          <div class="screenbox">
-          <video playsinline controls preload="none" width="1280" height="720" poster="/assets/wake-results.jpg" aria-label="Wake demo with sample messages and shortened waits">
-            <source src="/assets/wake-inbox-demo-030.mp4" type="video/mp4" />
-            <a href="/assets/wake-inbox-demo-030.mp4">Download the demo</a>
-          </video>
-          </div>
-          <p class="note">Sample messages in a live test. The video shortens the waits.</p>
-        </div>
+        <div class="mock"><div class="scene bubbles">
+          <p class="from">My export dates shift back a day.</p><p class="to"><b>Bug</b> Report export shifts dates back one day.</p>
+          <p class="from">Please add a dark theme.</p><p class="to"><b>Request</b> Add a dark theme for the dashboard.</p>
+        </div><p class="note">Two messages from the sample inbox, and what Dot saved.</p></div>
       </section>
       <section id="setup">
         <h2>Connect Wake to Dot</h2>
@@ -100,13 +95,14 @@
           <li><h3>Send an event</h3><p>Use the button in your inbox, or send an HTTP POST from your app. Keep the sender URL private. Delivered means OpenAI received the event. Completed means Dot saved a result.</p></li>
         </ol>
       </section>
-      <section class="block" id="feedback">
-        <h2>What happens to feedback?</h2>
-        <p class="lead">Two messages from the sample inbox, and what Dot saved.</p>
-        <div class="sorts">
-          <div class="scene"><p class="from">My export dates shift back a day.</p><p class="to"><b>Bug</b> Report export shifts dates back one day.</p></div>
-          <div class="scene"><p class="from">Please add a dark theme.</p><p class="to"><b>Request</b> Add a dark theme for the dashboard.</p></div>
-        </div>
+      <section class="block pair scene" id="demo">
+        <div><h2>Watch it work</h2><p class="lead">Create an inbox, connect Dot, send two messages, and read what it saved.</p><p class="note">Sample messages in a live test. The video shortens the waits.</p></div>
+          <div class="screenbox">
+          <video playsinline controls preload="none" width="1280" height="720" poster="/assets/wake-results.jpg" aria-label="Wake demo with sample messages and shortened waits">
+            <source src="/assets/wake-inbox-demo-030.mp4" type="video/mp4" />
+            <a href="/assets/wake-inbox-demo-030.mp4">Download the demo</a>
+          </video>
+          </div>
       </section>
       <section class="block" id="limits">
         <h2>Limits and privacy</h2>
