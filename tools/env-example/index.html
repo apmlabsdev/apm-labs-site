@@ -23,50 +23,29 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "name": ".env to .env.example Generator",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Any (web browser)",
-        "url": "https://apmlabs.dev/tools/env-example/",
-        "description": "Free client-side converter that strips secrets, API keys, private keys and database passwords from a .env file to produce a clean .env.example without uploading anything.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": ".env to .env.example Generator",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "url": "https://apmlabs.dev/tools/env-example/",
+      "description": "Free client-side converter that strips secrets, API keys, private keys and database passwords from a .env file to produce a clean .env.example without uploading anything.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is my .env file uploaded to a server?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. All parsing and secret stripping runs locally inside your browser tab, and the page sets a strict Content-Security-Policy connect-src rule blocking external uploads. You can load the page, turn off your Wi-Fi, and it still works."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does it handle database connection strings like DATABASE_URL?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Connection strings with embedded credentials (postgres://, mysql://, redis://, mongodb+srv://, amqp://) keep their protocol, port and database path while replacing the username, password and non-local host with safe placeholders."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which variables stay untouched when 'Keep safe defaults' is enabled?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Non-secret configuration such as PORT, NODE_ENV, LOG_LEVEL, AWS_REGION, TZ and localhost URLs without credentials are preserved. Any value matching known key formats (Stripe, OpenAI, Anthropic, AWS, GitHub, JWT, PEM) or high-entropy strings is always stripped."
-            }
-          }
-        ]
+      "publisher": {
+        "@type": "Organization",
+        "name": "APM Labs",
+        "url": "https://apmlabs.dev/"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />

@@ -24,54 +24,63 @@
   <meta name="twitter:title" content="UmbraMail — Dark-Mode Email QA in Chrome" />
   <meta name="twitter:description" content="Catch invisible logos, ugly white boxes, broken CTA links, and 102 KB Gmail clipping before you hit send. 100% local & free." />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://apmlabs.dev/umbramail/#software",
-        "mainEntityOfPage": "https://apmlabs.dev/umbramail/",
-        "name": "UmbraMail",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Chrome, Edge, Brave",
-        "softwareVersion": "0.6.0",
-        "url": "https://apmlabs.dev/umbramail/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc",
-        "description": "Free local-first Chrome Side Panel extension for checking emails in five simulated dark mode email apps and repairing logos that disappear.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "@id": "https://apmlabs.dev/#studio", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://apmlabs.dev/umbramail/#software",
+      "mainEntityOfPage": "https://apmlabs.dev/umbramail/",
+      "name": "UmbraMail",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Chrome, Edge, Brave",
+      "softwareVersion": "0.6.0",
+      "url": "https://apmlabs.dev/umbramail/",
+      "downloadUrl": "https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc",
+      "description": "Free local-first Chrome Side Panel extension for checking emails in five simulated dark mode email apps and repairing logos that disappear.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why do black transparent PNG logos disappear in Gmail iOS and Outlook Dark Mode?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Some email apps, such as Gmail on iOS and Outlook on Windows, can turn a light email background dark while leaving the pixels of a transparent PNG as they are. A black logo then sits on dark grey and almost disappears. UmbraMail detects this and adds a white outline locally, which blends in on white backgrounds and stands out on dark ones."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does UmbraMail upload my email drafts or brand assets to any server?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. UmbraMail works inside your Chrome side panel. Your email and your images are not uploaded. There are no accounts and no analytics. One thing to know: to show the email, its pictures are loaded from the servers they are already on. Since version 0.5.0, the preview replaces the tracking pixels it recognizes, so they are not loaded."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which email builders work with UmbraMail?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "UmbraMail captures directly from Klaviyo, HubSpot, Mailchimp, Brevo, Stripo, Beefree, Gmail, or local .html and .eml files right beside your editor tab."
-            }
-          }
-        ]
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://apmlabs.dev/#studio",
+        "name": "APM Labs",
+        "url": "https://apmlabs.dev/"
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do black transparent PNG logos disappear in Gmail iOS and Outlook Dark Mode?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some email apps, such as Gmail on iOS and Outlook on Windows, can turn a light email background dark while leaving the pixels of a transparent PNG as they are. A black logo then sits on dark grey and almost disappears. UmbraMail detects this and adds a white outline locally, which blends in on white backgrounds and stands out on dark ones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does UmbraMail upload my email drafts or brand assets to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. UmbraMail works inside your Chrome side panel. Your email and your images are not uploaded. There are no accounts and no analytics. One thing to know: to show the email, its pictures are loaded from the servers they are already on. Since version 0.5.0, the preview replaces the tracking pixels it recognizes, so they are not loaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which email editors work with UmbraMail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UmbraMail works right beside Klaviyo, HubSpot, Mailchimp, Brevo, Stripo, Beefree, Gmail, or local .html / .eml preview tabs."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />

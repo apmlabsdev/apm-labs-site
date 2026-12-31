@@ -22,50 +22,29 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "name": "Email Dark Mode CSS Support Matrix & Generator",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Any (web browser)",
-        "url": "https://apmlabs.dev/tools/email-dark-mode-css/",
-        "description": "Interactive reference matrix of email dark mode CSS support (prefers-color-scheme and Outlook [data-ogsc]) plus a free client-side generator with WCAG contrast checking.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Email Dark Mode CSS Support Matrix & Generator",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "url": "https://apmlabs.dev/tools/email-dark-mode-css/",
+      "description": "Interactive reference matrix of email dark mode CSS support (prefers-color-scheme and Outlook [data-ogsc]) plus a free client-side generator with WCAG contrast checking.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Does Gmail support @media (prefers-color-scheme: dark) in HTML emails?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Neither Gmail Web nor the Gmail iOS and Android apps honor @media (prefers-color-scheme: dark). Gmail iOS and Android automatically invert light backgrounds and dark text instead."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are [data-ogsc] and [data-ogsb] in Outlook dark mode CSS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Outlook.com, New Outlook, and the Outlook iOS and Android apps add data-ogsc (original text color) and data-ogsb (original background color) attributes when they switch an email into dark mode, letting you override colors in CSS."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why do dark PNG logos still disappear even with dark mode CSS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Email clients darken backgrounds and text, not the pixels inside PNG images. Clients like Gmail iOS, Gmail Android and Outlook Classic ignore dark mode CSS swaps, so adding a thin white outline to dark PNG logos is the most reliable fix across every inbox."
-            }
-          }
-        ]
+      "publisher": {
+        "@type": "Organization",
+        "name": "APM Labs",
+        "url": "https://apmlabs.dev/"
       }
-    ]
-  }
+    }
+  ]
+}
   </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />

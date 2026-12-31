@@ -25,55 +25,72 @@
   <meta name="twitter:description" content="Task Manager shows what is big. Usual shows what is different. Free, open-source, offline-only." />
   <meta name="twitter:image" content="https://apmlabs.dev/assets/og-usual.png" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://apmlabs.dev/usual/#software",
-        "mainEntityOfPage": "https://apmlabs.dev/usual/",
-        "name": "Usual",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Windows, macOS, Linux",
-        "softwareVersion": "0.2.1",
-        "url": "https://apmlabs.dev/usual/",
-        "downloadUrl": "https://github.com/apmlabsdev/usual/releases/latest",
-        "license": "https://github.com/apmlabsdev/usual/blob/main/LICENSE",
-        "description": "Free, MIT open-source desktop and CLI app that learns what each program normally uses on your machine and highlights what is different. Built in Rust with zero networking code.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@type": "Organization", "@id": "https://apmlabs.dev/#studio", "name": "APM Labs", "url": "https://apmlabs.dev/" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://apmlabs.dev/usual/#software",
+      "mainEntityOfPage": "https://apmlabs.dev/usual/",
+      "name": "Usual",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareVersion": "0.2.1",
+      "url": "https://apmlabs.dev/usual/",
+      "downloadUrl": "https://github.com/apmlabsdev/usual/releases/latest",
+      "license": "https://github.com/apmlabsdev/usual/blob/main/LICENSE",
+      "description": "Free, MIT open-source desktop and CLI app that learns what each program normally uses on your machine and highlights what is different. Built in Rust with zero networking code.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How long does Usual need before it shows what is usual?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The comparison starts after 3 earlier days with data. Until then, Usual shows what each app uses right now, over the last hour, and over the last 24 hours."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Usual connect to the internet or send telemetry?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. There is no networking code in the program, and an automated test fails on Windows, macOS, and Linux if any appears. It reads the OS connection table to flag unsigned apps that are online, but opens no connections itself and saves no addresses."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why does Windows or macOS warn when I first open Usual?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The binaries are not signed or notarized yet. Every release archive is built directly by GitHub Actions from the public repository and can be verified with gh attestation verify before you run it."
-            }
-          }
-        ]
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://apmlabs.dev/#studio",
+        "name": "APM Labs",
+        "url": "https://apmlabs.dev/"
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do I not see \"usually\" numbers on day one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usual needs at least 3 earlier days with recorded data before it compares an app against its baseline. Until then, it shows current, last-hour and 24-hour resource use so you still have a clear view."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Usual not do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not an antivirus and never labels a file as safe or malicious. It does not kill processes, \"optimize\" RAM, or read CPU temperature (which would require a driver). When it finds no unusual resource spike, it tells you honestly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do updates and uninstalling work if it is offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usual never updates itself. When you want to check for a new version, Settings opens the release page in your browser. Running a new version hands off cleanly and keeps your local history. To remove it, press Delete history in Settings, quit the app, and delete the folder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is Usual free and open source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usual is published under the MIT license by APM Labs. Anyone can inspect the code, verify that it never talks to the internet, build it from source, or add plain-English descriptions for confusing processes."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="preload" href="/assets/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />
