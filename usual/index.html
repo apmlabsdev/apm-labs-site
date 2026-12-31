@@ -114,7 +114,7 @@
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="chapters">
       <section class="hero">
         <div>
           <h1>Which app is slowing you down?</h1>
@@ -152,24 +152,24 @@
         </div>
       </section>
 
-      <section class="block pair" id="how">
+      <section class="block pair scene" id="how">
         <div>
           <h2>Compares each app only with itself</h2>
           <p>Your render took 30 minutes last week and takes 55 today. Usual sits quietly in your system tray, records minute averages for CPU, memory, disk, graphics and video memory, and builds a 14-day baseline strictly on your PC.</p>
           <ul class="ticks" style="margin-top:20px">
             <li><b>Apps, not 300 raw processes:</b> groups Chrome tabs and helper processes on one line, with full paths and publishers one click away</li>
             <li><b>Plain-English explanations:</b> explains what cryptic background processes actually do</li>
-            <li><b>Worth a look:</b> gently asks about forgotten 3-day Node servers, growing memory leaks, or unsigned programs connected online — without calling anything a virus</li>
+            <li><b>Worth a look:</b> gently asks about forgotten 3-day Node servers, growing memory leaks, or unsigned programs connected online, without calling anything a virus</li>
             <li><b>No nag popups:</b> say "It's fine", snooze for 24 hours, or mute noisy tools anytime</li>
           </ul>
         </div>
         <img class="shot" src="/assets/usual-window.png" alt="The Usual window showing Google Chrome using 9.0 GB memory instead of its usual 2.9 GB, OneDrive using 22% CPU instead of 1%, and two Worth a look questions" width="1480" height="1570" loading="lazy" />
       </section>
 
-      <section class="block pair" id="cli">
+      <section class="block pair scene" id="cli">
         <div>
           <h2>Desktop window and terminal CLI</h2>
-          <p>Filter by processor, memory, files, graphics or video memory — right now, over the last hour, or over the last 24 hours so you can still see what slowed down a finished export.</p>
+          <p>Filter by processor, memory, files, graphics or video memory, right now, over the last hour, or over the last 24 hours so you can still see what slowed down a finished export.</p>
           <p>Every feature also works from the terminal through <code>usual-ctl</code>, with optional <code>--json</code> output for scripts and status bars:</p>
           <pre style="margin-top:16px"><code>usual-ctl state --json
 usual-ctl apps day memory
@@ -179,7 +179,7 @@ usual-ctl summary</code></pre>
         <img class="shot" src="/assets/usual-processor.png" alt="Usual filtered to processor use with the busiest app listed first" width="1480" height="1460" loading="lazy" />
       </section>
 
-      <section class="block band" id="offline">
+      <section class="block" id="offline">
         <h2>It never connects to the internet</h2>
         <div class="facts">
           <div><h3>Zero networking code</h3><p>There is no network client in the binary, and <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">an automated test</a> fails on Windows, macOS and Linux if any appears.</p></div>
@@ -191,12 +191,12 @@ usual-ctl summary</code></pre>
         </div>
       </section>
 
-      <section class="block pair" id="install">
+      <section class="block pair scene" id="install">
         <div>
           <h2>Install without admin rights</h2>
           <p>Download the archive for your system from <a href="https://github.com/apmlabsdev/usual/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>, extract it anywhere, and run it. No installer, no account, and no auto-updater.</p>
           <ul class="ticks" style="margin-top:16px">
-            <li><b>Windows (x64):</b> <code>usual-windows-x64.zip</code> — run <code>usual.exe</code></li>
+            <li><b>Windows (x64):</b> <code>usual-windows-x64.zip</code>, run <code>usual.exe</code></li>
             <li><b>macOS (Apple Silicon &amp; Intel):</b> <code>usual-macos-arm64.tar.gz</code> or <code>usual-macos-x64.tar.gz</code></li>
             <li><b>Linux (x64):</b> <code>usual-linux-x64.tar.gz</code></li>
           </ul>
@@ -214,7 +214,7 @@ busy = "While many or large files sync."</code></pre>
         </div>
       </section>
 
-      <section class="block aside" id="faq">
+      <section class="block" id="faq">
         <h2>Questions</h2>
         <div class="faq">
           <details open>
@@ -237,22 +237,11 @@ busy = "While many or large files sync."</code></pre>
       </section>
     </main>
 
-    <footer class="foot">
-      <span>&copy; 2026 <a href="/">APM Labs</a></span>
-      <nav aria-label="More">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
-        <a href="/tools/dark-mode-logo/">Logo fixer</a>
-        <a href="/tools/email-check/">Email size check</a>
-        <a href="/changelog/">Changelog</a>
-        <a href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Usual on GitHub</a>
-        <a href="https://legal.apmlabs.dev/">Privacy and terms</a>
-        <a href="/contact/">Contact</a>
-        <a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a>
-      </nav>
+    <footer class="foot cols">
+      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
+      <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>
   </div>
   <script src="/assets/site.js"></script>

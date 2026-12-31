@@ -101,7 +101,7 @@
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="chapters">
       <section class="hero" id="simulator">
         <div>
           <h1>Preview emails in dark mode.</h1>
@@ -142,7 +142,7 @@
         <p class="note" style="margin-top:28px">A simulation, not a screenshot service. It is close, but a test on a real phone is still the final check.</p>
       </section>
 
-      <section class="block pair" id="repair">
+      <section class="block pair scene" id="repair">
         <div>
           <h2>Repair the logo without opening a design tool</h2>
           <ul class="ticks" style="margin-top:20px">
@@ -156,7 +156,7 @@
         <img class="shot" src="/assets/umbramail-split.webp?v=0.6.0" alt="The UmbraMail panel with a slanted divider between the light and the dark version of an email, after the logo was repaired" width="852" height="1200" loading="lazy" />
       </section>
 
-      <section class="block band">
+      <section class="block">
         <h2>And the mistakes that slip through</h2>
         <div class="facts">
           <div><h3>Clipped messages</h3><p>Gmail cuts off emails above 102 KB, often with the unsubscribe link. UmbraMail shows the size, and about where the cut would fall, before you send.</p></div>
@@ -166,12 +166,12 @@
         </div>
       </section>
 
-      <section class="block pair" id="demo">
+      <section class="block pair scene" id="demo">
         <div><h2>Watch it work</h2><p class="lead">Find the logo that disappears, repair it, and check light mode again.</p></div>
         <button class="video" style="margin:0" type="button" data-yt="MEp0WBKmPQ4" data-title="UmbraMail demo video"><img src="/assets/umbramail-video.webp" alt="" width="1120" height="630" loading="lazy" /><span>Watch the video</span></button>
       </section>
 
-      <section class="block aside" id="faq">
+      <section class="block" id="faq">
         <h2>Questions</h2>
         <div class="faq">
           <details open>
@@ -190,24 +190,11 @@
       </section>
     </main>
 
-    <footer class="foot">
-      <span>&copy; 2026 <a href="/">APM Labs</a></span>
-      <nav aria-label="More">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
-        <a href="/tools/dark-mode-logo/">Logo fixer</a>
-        <a href="/tools/email-check/">Email size check</a>
-        <a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a>
-        <a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a>
-        <a href="/changelog/">Changelog</a>
-        <a href="https://legal.apmlabs.dev/umbramail/privacy.html">Privacy</a>
-        <a href="https://legal.apmlabs.dev/umbramail/terms.html">Terms</a>
-        <a href="/contact/">Contact</a>
-        <a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a>
-      </nav>
+    <footer class="foot cols">
+      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
+      <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/umbramail/privacy.html">Privacy</a><a href="https://legal.apmlabs.dev/umbramail/terms.html">Terms</a></nav>
     </footer>
   </div>
   <script src="/assets/site.js"></script>

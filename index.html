@@ -140,7 +140,7 @@
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="chapters">
       <div class="home-head">
         <div class="sky" aria-hidden="true"></div>
         <h1>Small tools. <span>For developers.</span></h1>
@@ -169,6 +169,7 @@
             <p>Hide common API keys while sharing your editor or pasting into Slack and AI chats. Keys stay on your machine.</p>
             <div class="row"><a class="btn" href="https://ghostkey.apmlabs.dev/">Try free for 14 days</a><a class="btn quiet checkout" href="https://buy.polar.sh/polar_cl_6JGJ2KTvgk2IgoyeAJQlRMghtuGp7olkUE1DJ1D8dfM" target="_blank" rel="noopener" aria-label="Buy GhostKey Personal Pro for $15 once at Polar (opens in a new tab)">Buy GhostKey Pro <span>$15</span></a></div>
             <div class="plans">Pay once via Polar for v1.x. <a href="https://ghostkey.apmlabs.dev/#pricing">Compare plans</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/latest">All downloads</a></div>
+            <p class="note">Made for Windows first, with early macOS and Linux builds. After the trial, a smaller free plan stays.</p>
           </div>
           <div class="win call">
             <div class="stage" style="padding-top:10px">
@@ -184,7 +185,6 @@
             </div>
             <div class="win-bot"><label class="switch"><input type="checkbox" checked /><span>GhostKey is <span class="on">on</span><span class="off">off</span></span></label><span>What the call sees</span></div>
           </div>
-          <p class="note">Made for Windows first, with early macOS and Linux builds. After the trial, a smaller free plan stays.</p>
         </article>
 
         <article class="feature monitor">
@@ -259,7 +259,7 @@
         </div>
       </section>
 
-      <section class="block band" id="principles">
+      <section class="block" id="principles">
         <h2>What you can count on</h2>
         <div class="facts">
           <div><h3>Where your data goes</h3><p>GhostKey and Usual run on your computer. Wake hosts your inbox and sends subscribed messages to OpenAI. Do not send it sensitive data.</p></div>
@@ -269,25 +269,11 @@
       </section>
     </main>
 
-    <footer class="foot">
-      <span>&copy; 2026 <a href="/">APM Labs</a></span>
-      <nav aria-label="More">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
-        <a href="/tools/dark-mode-logo/">Logo fixer</a>
-        <a href="/tools/email-check/">Email size check</a>
-        <a href="/tools/email-dark-mode-css/">Email dark mode CSS</a>
-        <a href="/tools/env-example/">.env.example generator</a>
-        <a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a>
-        <a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a>
-        <a href="/changelog/">Changelog</a>
-        <a href="https://legal.apmlabs.dev/">Privacy and terms</a>
-        <a href="/contact/">Contact</a>
-        <a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a>
-      </nav>
+    <footer class="foot cols">
+      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
+      <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>
   </div>
   <script src="/assets/offer.js"></script>
