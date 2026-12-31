@@ -1,70 +1,29 @@
-/* Match the Wake inbox, including the browser's native controls. */
-body[data-paper] {
-  color-scheme: light;
-  --paper: #faf9f3;
-  --ink: #1d201c;
-  --print: var(--ink);
-  --secondary: #595c54;
-  --rule: #d8d8ce;
-  --strong-rule: #797b71;
-  --linen: #fff;
-  --tint: #eeeee6;
-  --signal: #ff602c;
-  --rust: #a3340d;
-  --on-fill: #16170f;
+/* Wake: the shared dark look, with the orange of the Wake inbox as light behind the demo. */
+body[data-paper] { --signal:#ff602c; --rust:#ff9168; --on-fill:#16170f; }
+.wake .hero { position:relative; isolation:isolate; }
+.wake .hero::before {
+  content:""; position:absolute; z-index:-2; right:-180px; top:-110px; width:min(980px,130vw); height:760px; pointer-events:none;
+  background:radial-gradient(closest-side, rgb(255 96 44 / .34), rgb(255 96 44 / .1) 55%, transparent);
 }
-[data-paper] .top {
-  border-color: var(--line);
+@media (max-width:960px) { .wake .hero::before { top:auto; bottom:-120px; right:-15vw; } }
+/* A signal spreading from the inbox */
+.wake #demo { position:relative; min-width:0; }
+.wake #demo::before, .wake #demo::after {
+  content:""; position:absolute; z-index:-1; inset:-22px -22px 14px; border:1px solid rgb(255 96 44 / .4); border-radius:34px; pointer-events:none;
 }
-.top nav a[aria-current] {
-  text-decoration-color: var(--signal);
-  text-decoration-thickness: 3px;
+.wake #demo::after { inset:-46px -46px -10px; border-color:rgb(255 96 44 / .16); border-radius:56px; }
+@media (prefers-reduced-motion:no-preference) {
+  .wake #demo::before { animation:signal 1.8s .3s ease-out 2 both; } .wake #demo::after { animation:signal 1.8s .6s ease-out 2 both; }
 }
-[data-paper] .btn {
-  border-radius: 10px;
-}
-[data-paper] .btn:not(.quiet):hover {
-  background: #ff7546;
-  color: var(--on-fill);
-}
-.wake a:not(.btn):hover {
-  color: var(--ink);
-}
-.wake a:not(.btn) {
-  text-decoration-color: var(--signal);
-}
-.wake h1 {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-.wake #demo { min-width: 0; }
-.wake .hero h2 {
-  margin-top: 12px;
-  font-size: clamp(26px, 3vw, 40px);
-}
-.wake video {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 16px;
-  background: var(--surface);
-}
-.wake video + p { margin-top: 12px; }
-.wake #setup { margin-top: 48px; }
-.wake ol { padding: 0; counter-reset: step; }
-.wake ol li {
-  display: grid;
-  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
-  gap: 8px 48px;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-  counter-increment: step;
-}
-.wake ol h3::before {
-  content: counter(step) ". ";
-  color: var(--accent);
-}
-@media (max-width: 760px) {
-  .wake ol li { grid-template-columns: minmax(0, 1fr); }
-}
+@keyframes signal { from { opacity:0; transform:scale(.93); } 45% { opacity:1; } to { opacity:1; transform:none; } }
+.wake h1 { display:flex; align-items:center; gap:14px; }
+.wake .hero h2 { margin-top:12px; font-size:clamp(26px,3vw,38px); }
+.wake video { display:block; width:100%; height:auto; border-radius:18px; background:var(--surface); }
+.wake video + p { margin-top:12px; }
+.wake #setup { margin-top:72px; }
+.wake ol { padding:0; counter-reset:step; list-style:none; }
+.wake ol li { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,8fr); gap:8px 48px; padding:24px 0; border-bottom:1px solid var(--line); counter-increment:step; }
+.wake ol h3 { display:flex; align-items:center; gap:14px; }
+.wake ol h3::before { content:counter(step); display:grid; place-items:center; flex:none; width:32px; height:32px; border-radius:50%; background:rgb(255 96 44 / .16); color:var(--accent); font-size:16px; }
+.wake .facts strong { color:var(--accent); }
+@media (max-width:760px) { .wake ol li { grid-template-columns:minmax(0,1fr); } .wake #demo::after { display:none; } .wake #demo::before { inset:-10px -10px 24px; border-radius:26px; } }
