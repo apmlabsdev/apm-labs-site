@@ -7,7 +7,7 @@ body[data-paper] { --signal:#ff602c; --rust:#ff9168; --on-fill:#16170f; }
 }
 @media (max-width:960px) { .wake .hero::before { top:auto; bottom:-120px; right:-15vw; } }
 /* A signal spreading from the inbox */
-.wake #demo { position:relative; min-width:0; }
+.wake .hero > #demo { position:relative; min-width:0; align-self:center; margin:0; padding:0; }
 .wake #demo::before, .wake #demo::after {
   content:""; position:absolute; z-index:-1; inset:-22px -22px 14px; border:1px solid rgb(255 96 44 / .4); border-radius:34px; pointer-events:none;
 }

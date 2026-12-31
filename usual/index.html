@@ -184,8 +184,8 @@ usual-ctl summary</code></pre>
           <div><h3>Zero networking code</h3><p>There is no network client in the binary, and <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">an automated test</a> fails on Windows, macOS and Linux if any appears.</p></div>
           <div><h3>Reads connections, opens none</h3><p>Usual reads the connection table your OS already maintains so it can ask about unsigned apps connected online. It opens no connections itself and saves no addresses.</p></div>
           <div><h3>Local history only</h3><p>Keeps minute detail for up to 2 days and daily summaries for 14 days in your local user folder. No window titles, no command lines, and one button deletes everything.</p></div>
-          <div><h3>Verifiable builds</h3><p>Every release archive is built by GitHub Actions directly from the MIT repository. Verify any archive before opening it:</p>
-            <div class="cmd"><pre tabindex="0"><code id="attest">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div>
+          <div><h3>Verifiable builds</h3><div style="min-width:0"><p>Every release archive is built by GitHub Actions directly from the MIT repository. Verify any archive before opening it:</p>
+            <div class="cmd"><pre tabindex="0"><code id="attest">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div></div>
           </div>
         </div>
       </section>
