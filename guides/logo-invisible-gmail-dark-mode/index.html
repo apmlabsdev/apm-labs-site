@@ -83,23 +83,28 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <div class="id"><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
+        <a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a>
+        <a href="/usual/" translate="no">Usual</a>
+        <a href="/umbramail/" translate="no">UmbraMail</a>
+        <a href="/wake/" translate="no">Wake</a>
         <a href="/#free">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
       </nav>
     </header>
 
-    <main id="main">
-      <article class="prose">
-      <h1>Why is my email logo invisible in Gmail dark mode?</h1>
-      <p class="note">A practical guide for email marketers. Updated 22 December 2026.</p>
+    <main id="main" class="guide">
+      <header class="intro scene">
+        <div><h1>Why is my email logo invisible in Gmail dark mode?</h1><p class="lead">A dark logo on a clear background stays dark when the email turns dark. Here is what each app does, and four ways to fix it.</p><p class="note" style="margin-top:14px">For email marketers. Updated 22 December 2026.</p></div>
+        <div class="look demo"><figure><div class="mail dark"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></div><figcaption>Before: a #111111 logo on #181818</figcaption></figure>
+        <figure><div class="mail dark fixed"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></div><figcaption>After: the same logo with a light outline</figcaption></figure></div>
+      </header>
+      <div class="prose">
+      
+      
 
       <div class="answer">
         <p><strong>Short answer:</strong> in dark mode, Gmail&rsquo;s mobile app can turn your white email background dark, but it generally does not repaint the pixels inside your logo image. A black or navy logo on a transparent PNG is then dark artwork on a dark background.</p>
@@ -117,10 +122,6 @@
         <a href="#sources">Sources</a>
       </nav>
 
-      <div class="demo">
-        <figure><div class="mail dark"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></div><figcaption>Before: a #111111 logo on #181818</figcaption></figure>
-        <figure><div class="mail dark fixed"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></div><figcaption>After: the same logo with a light outline</figcaption></figure>
-      </div>
 
       <div class="try">
         <h2 id="fix-yours-now">Fix yours now</h2>
@@ -143,7 +144,7 @@
       </table>
 
       <h3>Gmail app on iPhone and iPad</h3>
-      <p>Usually described as the most aggressive: light backgrounds become dark, dark text becomes light, and backgrounds that were already dark can flip to light. Your <code>prefers-color-scheme</code> CSS is ignored. <a href="https://www.campaignmonitor.com/resources/guides/dark-mode-in-email/" target="_blank" rel="noopener">Campaign Monitor</a> reports that PNG, JPG and GIF files are left alone, while <a href="https://www.courier.com/blog/dark-mode-email-design" target="_blank" rel="noopener">Courier</a> warns that Gmail can apply a color filter to PNG artwork.</p>
+      <p>Usually described as the most aggressive: light backgrounds become dark, dark text becomes light, and backgrounds that were already dark can flip to light. Your <code translate="no">prefers-color-scheme</code> CSS is ignored. <a href="https://www.campaignmonitor.com/resources/guides/dark-mode-in-email/" target="_blank" rel="noopener">Campaign Monitor</a> reports that PNG, JPG and GIF files are left alone, while <a href="https://www.courier.com/blog/dark-mode-email-design" target="_blank" rel="noopener">Courier</a> warns that Gmail can apply a color filter to PNG artwork.</p>
 
       <h3>Gmail app on Android</h3>
       <p>Sources disagree. <a href="https://www.litmus.com/blog/the-ultimate-guide-to-dark-mode-for-email-marketers" target="_blank" rel="noopener">Litmus</a> and Courier call it a partial inversion (light areas go dark, dark areas mostly stay), while others describe a full one. It can vary with app version and device. Either way, the media query is not supported, so a dark logo on a darkened background is at risk.</p>
@@ -152,17 +153,17 @@
       <p>The dark theme changes the interface, but most current sources say the email body is shown as you wrote it. One <a href="https://support.omnisend.com/en/articles/10118006-dark-mode-in-emails-guide-for-omnisend-users" target="_blank" rel="noopener">older vendor guide</a> says full inversion can happen. A logo that looks fine here tells you nothing about the phone app.</p>
 
       <h3>Outlook for Windows (classic)</h3>
-      <p>With the Black Office theme, the message background turns dark and text colors are rewritten. Images are not recolored, and neither <code>prefers-color-scheme</code> nor Outlook.com&rsquo;s override attributes work. Readers can switch a message back to a light background with the sun button.</p>
+      <p>With the Black Office theme, the message background turns dark and text colors are rewritten. Images are not recolored, and neither <code translate="no">prefers-color-scheme</code> nor Outlook.com&rsquo;s override attributes work. Readers can switch a message back to a light background with the sun button.</p>
 
       <h3>Outlook.com and new Outlook</h3>
-      <p>Generally a partial inversion: colors are adjusted where needed, and images are not repainted. Outlook.com <a href="https://www.hteumeuleu.com/2021/emails-react-outlook-com-dark-mode/" target="_blank" rel="noopener">adds <code>data-ogsc</code> and <code>data-ogsb</code> attributes</a> to elements it recolors, and you can use them as CSS hooks. <a href="https://www.caniemail.com/features/css-at-media-prefers-color-scheme/" target="_blank" rel="noopener">Can I email</a> also lists <code>prefers-color-scheme</code> support, using those attributes.</p>
+      <p>Generally a partial inversion: colors are adjusted where needed, and images are not repainted. Outlook.com <a href="https://www.hteumeuleu.com/2021/emails-react-outlook-com-dark-mode/" target="_blank" rel="noopener">adds <code translate="no">data-ogsc</code> and <code translate="no">data-ogsb</code> attributes</a> to elements it recolors, and you can use them as CSS hooks. <a href="https://www.caniemail.com/features/css-at-media-prefers-color-scheme/" target="_blank" rel="noopener">Can I email</a> also lists <code translate="no">prefers-color-scheme</code> support, using those attributes.</p>
 
       <h3>Apple Mail on iPhone, iPad and Mac</h3>
-      <p>Apple Mail supports <code>prefers-color-scheme</code>. Whether it changes colors by itself depends on the email: simple messages, or ones with transparent or plain white backgrounds, can be darkened automatically, while designed emails with their own backgrounds often stay as written. Declaring <code>color-scheme: light dark</code> <a href="https://webkit.org/blog/8840/dark-mode-support-in-webkit/" target="_blank" rel="noopener">tells Mail that you handle dark mode yourself</a>, so then supply the dark styles too.</p>
+      <p>Apple Mail supports <code translate="no">prefers-color-scheme</code>. Whether it changes colors by itself depends on the email: simple messages, or ones with transparent or plain white backgrounds, can be darkened automatically, while designed emails with their own backgrounds often stay as written. Declaring <code translate="no">color-scheme: light dark</code> <a href="https://webkit.org/blog/8840/dark-mode-support-in-webkit/" target="_blank" rel="noopener">tells Mail that you handle dark mode yourself</a>, so then supply the dark styles too.</p>
 
       <h2 id="how-to-check-your-logo">How to check your logo</h2>
       <ol>
-        <li>Open the logo file over a <code>#181818</code> square and over pure black. If parts disappear, assume some readers will not see them.</li>
+        <li>Open the logo file over a <code translate="no">#181818</code> square and over pure black. If parts disappear, assume some readers will not see them.</li>
         <li>Send a real test to the Gmail app on an iPhone and on an Android phone, with the phone set to dark theme.</li>
         <li>Check Outlook with its dark theme on, and Apple Mail in dark appearance.</li>
         <li>Check light mode again after every change.</li>
@@ -181,11 +182,11 @@
 
       <h3>3. Use a mid-tone logo color</h3>
       <p><strong>Use it when</strong> you can adjust the color. A medium gray or a medium brand color stays visible on white and on near-black.</p>
-      <p><strong>Drawbacks:</strong> contrast is moderate on both. No single color reaches 4.5:1 against both white and <code>#181818</code>; about 4.2:1 is the ceiling. Aim for at least 3:1 on each. Pale and very deep brand colors do not qualify.</p>
+      <p><strong>Drawbacks:</strong> contrast is moderate on both. No single color reaches 4.5:1 against both white and <code translate="no">#181818</code>; about 4.2:1 is the ceiling. Aim for at least 3:1 on each. Pale and very deep brand colors do not qualify.</p>
 
       <h3>4. Swap two logos with CSS, where supported</h3>
       <p><strong>Use it when</strong> you control the HTML and want the exact white version of your logo in Apple Mail and Outlook.com.</p>
-      <pre><code>&lt;meta name="color-scheme" content="light dark"&gt;
+      <pre translate="no"><code translate="no">&lt;meta name="color-scheme" content="light dark"&gt;
 &lt;meta name="supported-color-schemes" content="light dark"&gt;
 &lt;style&gt;
   .logo-dark { display: none; }
@@ -205,11 +206,11 @@
        width="200" alt="Nordic Labs"&gt;
 &lt;/div&gt;
 &lt;!--&lt;![endif]--&gt;</code></pre>
-      <p><strong>Drawbacks:</strong> Gmail will keep showing the default logo, so the default must be safe on a dark background by itself (combine with fix 1, 2 or 3). The <code>data-ogsc</code> rules only match inside an element whose text color Outlook.com has changed. The conditional comment keeps the second logo out of classic Outlook. Some editors strip <code>&lt;style&gt;</code> blocks or comments, so test the sent email.</p>
+      <p><strong>Drawbacks:</strong> Gmail will keep showing the default logo, so the default must be safe on a dark background by itself (combine with fix 1, 2 or 3). The <code translate="no">data-ogsc</code> rules only match inside an element whose text color Outlook.com has changed. The conditional comment keeps the second logo out of classic Outlook. Some editors strip <code translate="no">&lt;style&gt;</code> blocks or comments, so test the sent email.</p>
 
       <h2 id="checklist">Checklist</h2>
       <ul>
-        <li>The default logo is readable on white and on <code>#181818</code>.</li>
+        <li>The default logo is readable on white and on <code translate="no">#181818</code>.</li>
         <li>It is a PNG with the intended transparency, not a JPG with an accidental white box.</li>
         <li>The image has descriptive alt text for when images are blocked.</li>
         <li>Any CSS swap is treated as an extra, not the only fix.</li>
@@ -219,9 +220,9 @@
       <h2 id="free-tools">Free tools</h2>
       <ul>
         <li><a href="/tools/dark-mode-logo/">Dark Mode Logo Fixer</a>: add a halo or a pill to your logo in the browser. Nothing is uploaded.</li>
-        <li><a href="/tools/email-dark-mode-css/">Email Dark Mode CSS Support Matrix &amp; Generator</a>: check which clients support <code>prefers-color-scheme</code> and <code>[data-ogsc]</code>, and generate copy-ready dark mode CSS.</li>
+        <li><a href="/tools/email-dark-mode-css/">Email Dark Mode CSS Support Matrix &amp; Generator</a>: check which clients support <code translate="no">prefers-color-scheme</code> and <code translate="no">[data-ogsc]</code>, and generate copy-ready dark mode CSS.</li>
         <li><a href="/tools/email-check/">Email Size Checker</a>: verify your email stays under Gmail&rsquo;s 102 KB clipping limit.</li>
-        <li><a href="/umbramail/">UmbraMail</a>: a free Chrome extension that simulates dark mode email clients and flags logos that may vanish.</li>
+        <li><a href="/umbramail/" translate="no">UmbraMail</a>: a free Chrome extension that simulates dark mode email clients and flags logos that may vanish.</li>
       </ul>
 
       <h2 id="sources">Sources</h2>
@@ -237,12 +238,14 @@
         <li><a href="https://webkit.org/blog/8840/dark-mode-support-in-webkit/" target="_blank" rel="noopener">WebKit: dark mode support</a></li>
         <li><a href="https://support.omnisend.com/en/articles/10118006-dark-mode-in-emails-guide-for-omnisend-users" target="_blank" rel="noopener">Omnisend: dark mode in emails</a></li>
       </ul>
-      </article>
+    
+      </div>
+      <section class="close scene umbra"><img src="/assets/umbramail-icon.png" alt="" width="72" height="72" loading="lazy" /><h2>Check every logo before you send</h2><p class="lead">UmbraMail finds logos that may disappear, shows the email in five dark inboxes, and repairs the picture. Free, with no account.</p><div class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a><a class="btn quiet" href="/tools/dark-mode-logo/">Fix one logo</a></div></section>
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

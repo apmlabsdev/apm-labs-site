@@ -63,13 +63,13 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/wake/"><img src="/assets/wake.svg" alt="" width="34" height="34" />Wake</a><a class="by" href="/">by APM Labs</a></div>
+      <div class="id"><a class="brand" href="/wake/" translate="no"><img src="/assets/wake.svg" alt="" width="34" height="34" /><span translate="no">Wake</span></a><a class="by" href="/">by APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
         <a href="#setup">Setup</a>
         <a href="#demo">Demo</a>
         <a href="#limits">Limits and privacy</a>
-        <a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a>
+        <a class="btn" href="https://wake.apmlabs.dev/"><span>Open <span translate="no">Wake</span></span></a>
       </nav>
     </header>
 
@@ -78,7 +78,7 @@
         <div>
           <h1>A webhook inbox for ChatGPT Dot</h1>
           <p class="lead">Send an event to a private URL. Dot follows the instructions you wrote, even with the chat closed. Read the result in your inbox.</p>
-          <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="#setup">Setup guide</a></div>
+          <div class="row"><a class="btn" href="https://wake.apmlabs.dev/"><span>Open <span translate="no">Wake</span></span></a><a class="btn quiet" href="#setup">Setup guide</a></div>
           <p class="note">Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
         </div>
         <div class="mock"><div class="scene bubbles">
@@ -88,11 +88,11 @@
         </div><p class="note">Two messages from the sample inbox, and what Dot saved.</p></div>
       </section>
       <section id="setup">
-        <h2>Connect Wake to Dot</h2>
+        <h2>Connect <span translate="no">Wake</span> to Dot</h2>
         <ol class="facts">
-          <li><h3>Create an inbox</h3><p>Open Wake and choose Create free inbox. Use the same browser throughout setup. It stores the only dashboard key.</p></li>
-          <li><h3>Add Wake Inbox</h3><p>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a>, add a custom MCP server named Wake Inbox. Copy the MCP URL from Wake, choose OAuth with client ID metadata (CIMD) and approve access in your browser.</p></li>
-          <li><h3>Subscribe in Dot</h3><p>Choose a workflow: check the connection, classify feedback or write your own instructions. Copy the setup prompt from Wake and send it in <a href="https://chatgpt.com/dots/home">Dot</a>. Wait for Listening in Wake.</p></li>
+          <li><h3>Create an inbox</h3><p>Open <span translate="no">Wake</span> and choose Create free inbox. Use the same browser throughout setup. It stores the only dashboard key.</p></li>
+          <li><h3><span>Add <span translate="no">Wake</span> Inbox</span></h3><p>In <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a>, add a custom MCP server named <span translate="no">Wake</span> Inbox. Copy the MCP URL from <span translate="no">Wake</span>, choose OAuth with client ID metadata (CIMD) and approve access in your browser.</p></li>
+          <li><h3>Subscribe in Dot</h3><p>Choose a workflow: check the connection, classify feedback or write your own instructions. Copy the setup prompt from <span translate="no">Wake</span> and send it in <a href="https://chatgpt.com/dots/home">Dot</a>. Wait for Listening in <span translate="no">Wake</span>.</p></li>
           <li><h3>Send an event</h3><p>Use the button in your inbox, or send an HTTP POST from your app. Keep the sender URL private. Delivered means OpenAI received the event. Completed means Dot saved a result.</p></li>
         </ol>
       </section>
@@ -108,21 +108,21 @@
       <section class="block" id="limits">
         <h2>Limits and privacy</h2>
         <div class="facts">
-          <div><h3>How much can I send?</h3><p>One active Dot subscription per inbox. Wake accepts 100 events each calendar month and keeps the latest 20 for up to seven days. An inbox nobody uses for 30 days is deleted. ChatGPT plan limits apply separately.</p></div>
-          <div><h3>Who receives the messages?</h3><p>Wake stores your events and sends subscribed messages to OpenAI. Do not send passwords, payment data or other sensitive data. Delivery is best effort, so do not make Wake the only path for something critical. Read the <a href="https://wake.apmlabs.dev/privacy">privacy policy</a> and <a href="https://wake.apmlabs.dev/terms">terms</a>.</p></div>
-          <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in Wake or delete the inbox. Remove the plugin separately in ChatGPT. Deletion in Wake cannot recall messages already sent to OpenAI.</p></div>
+          <div><h3>How much can I send?</h3><p>One active Dot subscription per inbox. <span translate="no">Wake</span> accepts 100 events each calendar month and keeps the latest 20 for up to seven days. An inbox nobody uses for 30 days is deleted. ChatGPT plan limits apply separately.</p></div>
+          <div><h3>Who receives the messages?</h3><p><span translate="no">Wake</span> stores your events and sends subscribed messages to OpenAI. Do not send passwords, payment data or other sensitive data. Delivery is best effort, so do not make <span translate="no">Wake</span> the only path for something critical. Read the <a href="https://wake.apmlabs.dev/privacy">privacy policy</a> and <a href="https://wake.apmlabs.dev/terms">terms</a>.</p></div>
+          <div><h3>How do I stop?</h3><p>Disconnect ChatGPT in <span translate="no">Wake</span> or delete the inbox. Remove the plugin separately in ChatGPT. Deletion in <span translate="no">Wake</span> cannot recall messages already sent to OpenAI.</p></div>
         </div>
       </section>
       <section class="scene close">
         <img src="/assets/wake.svg" alt="" width="72" height="72" loading="lazy" />
         <h2>Send your first event.</h2>
         <p>Free, 100 events a month. Requires ChatGPT Dot and access to custom MCP plugins.</p>
-        <div class="row"><a class="btn" href="https://wake.apmlabs.dev/">Open Wake</a><a class="btn quiet" href="mailto:support@apmlabs.dev">Contact support</a></div>
+        <div class="row"><a class="btn" href="https://wake.apmlabs.dev/"><span>Open <span translate="no">Wake</span></span></a><a class="btn quiet" href="mailto:support@apmlabs.dev">Contact support</a></div>
       </section>
     </main>
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

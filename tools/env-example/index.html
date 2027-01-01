@@ -73,20 +73,20 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <div class="id"><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
+        <a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a>
+        <a href="/usual/" translate="no">Usual</a>
+        <a href="/umbramail/" translate="no">UmbraMail</a>
+        <a href="/wake/" translate="no">Wake</a>
         <a href="/#free" aria-current="page">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="chapters tool warm">
       <div class="page-head">
         <h1>Turn a .env file into .env.example</h1>
         <p class="lead">Strip API keys, passwords, PEM private keys and database credentials before committing a template to Git. Keeps your comments, variable order and safe defaults. Runs 100% in your browser.</p>
@@ -119,7 +119,7 @@
         </div>
         <div>
           <h2 id="out-label">Generated .env.example</h2>
-          <pre id="out" tabindex="0" role="region" aria-labelledby="out-label"></pre>
+          <pre id="out" tabindex="0" role="region" aria-labelledby="out-label" translate="no"></pre>
           <div class="row">
             <button class="btn small" id="copy" type="button" disabled>Copy .env.example</button>
             <button class="btn quiet small" id="download" type="button" disabled>Download .env.example</button>
@@ -131,32 +131,32 @@
       <section class="block">
         <h2>Good to know</h2>
         <div class="facts">
-          <div><h3>What is sent</h3><p>Never your <code>.env</code> file. Everything runs locally in this browser tab, and the page enforces a strict <code>Content-Security-Policy</code> (<code>connect-src</code>) that allows only our cookie-free visit counter. Load the page, go offline, and it still works.</p></div>
-          <div><h3>Database URLs</h3><p>Connection strings like <code>postgres://</code>, <code>mysql://</code>, <code>redis://</code> and <code>mongodb+srv://</code> keep their scheme, port and path while replacing credentials and non-local hostnames with <code>user:CHANGE_ME@your-host</code>.</p></div>
-          <div><h3>Multiline secrets</h3><p>Quoted PEM blocks (<code>-----BEGIN PRIVATE KEY-----</code>) are collapsed cleanly into a single placeholder instead of leaving broken lines behind.</p></div>
-          <div><h3>Double-check before committing</h3><p>Custom internal domains, customer emails or non-standard feature flags may stay if they do not look like secrets. Skim the generated <code>.env.example</code> once before running <code>git add</code>.</p></div>
+          <div><h3>What is sent</h3><p>Never your <code translate="no">.env</code> file. Everything runs locally in this browser tab, and the page enforces a strict <code translate="no">Content-Security-Policy</code> (<code translate="no">connect-src</code>) that allows only our cookie-free visit counter. Load the page, go offline, and it still works.</p></div>
+          <div><h3>Database URLs</h3><p>Connection strings like <code translate="no">postgres://</code>, <code translate="no">mysql://</code>, <code translate="no">redis://</code> and <code translate="no">mongodb+srv://</code> keep their scheme, port and path while replacing credentials and non-local hostnames with <code translate="no">user:CHANGE_ME@your-host</code>.</p></div>
+          <div><h3>Multiline secrets</h3><p>Quoted PEM blocks (<code translate="no">-----BEGIN PRIVATE KEY-----</code>) are collapsed cleanly into a single placeholder instead of leaving broken lines behind.</p></div>
+          <div><h3>Double-check before committing</h3><p>Custom internal domains, customer emails or non-standard feature flags may stay if they do not look like secrets. Skim the generated <code translate="no">.env.example</code> once before running <code translate="no">git add</code>.</p></div>
         </div>
         <p style="margin-top:28px">Need to clean something else? <a href="https://ghostkey.apmlabs.dev/mask">Mask keys in logs or code</a> · <a href="https://ghostkey.apmlabs.dev/har-cleaner">Clean a HAR file</a> · <a href="https://ghostkey.apmlabs.dev/api-key-formats">Check an API key prefix</a> · <a href="https://ghostkey.apmlabs.dev/hide-env-from-claude-code">Hide .env from Claude Code and Cursor</a>.</p>
       </section>
 
-      <section class="block pair">
+      <section class="block pair scene meet gk">
         <div>
           <h2>And while you share your screen?</h2>
-          <p class="lead">GhostKey is our 100% offline desktop app. It masks common API keys right inside VS Code, Cursor, JetBrains, Visual Studio and Neovim during calls, without touching your <code>.env</code> file on disk.</p>
+          <p class="lead">GhostKey is our 100% offline desktop app. It masks common API keys right inside VS Code, Cursor, JetBrains, Visual Studio and Neovim during calls, without touching your <code translate="no">.env</code> file on disk.</p>
           <div class="row"><a class="btn" href="https://ghostkey.apmlabs.dev/">See GhostKey</a><a class="btn quiet" href="https://ghostkey.apmlabs.dev/hide-env-while-screen-sharing">Screen-sharing guide</a></div>
         </div>
-        <div class="win"><div class="env">
+        <div class="win"><img class="over" src="/assets/ghost.webp" alt="" width="628" height="783" loading="lazy" /><div class="env" translate="no">
           <div data-n="1"><span><i>NODE_ENV</i>=production</span></div>
-          <div data-n="2"><span><i>STRIPE_SECRET_KEY</i>=<s class="mask">{{STRIPE_KEY_1}}</s></span></div>
-          <div data-n="3"><span><i>OPENAI_API_KEY</i>=<s class="mask">{{OPENAI_KEY_1}}</s></span></div>
+          <div data-n="2"><span><i>STRIPE_SECRET_KEY</i>=<s class="mask" translate="no">{{STRIPE_KEY_1}}</s></span></div>
+          <div data-n="3"><span><i>OPENAI_API_KEY</i>=<s class="mask" translate="no">{{OPENAI_KEY_1}}</s></span></div>
           <div data-n="4"><span><i>PORT</i>=3000</span></div>
         </div><div class="win-bot"><span>What people on the call see, with GhostKey on</span></div></div>
       </section>
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

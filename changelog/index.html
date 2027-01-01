@@ -37,50 +37,50 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <div class="id"><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
+        <a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a>
+        <a href="/usual/" translate="no">Usual</a>
+        <a href="/umbramail/" translate="no">UmbraMail</a>
+        <a href="/wake/" translate="no">Wake</a>
         <a href="/#free">Free tools</a>
         <a href="/changelog/" class="wide" aria-current="page">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="changes">
       <div class="page-head"><h1>Changelog</h1><p class="lead">What changed in each release, newest first. For GhostKey, your feed reader can follow the <a href="https://github.com/apmlabsdev/GhostKey-app/releases.atom">release feed</a>. Before you open a new Windows version, see <a href="https://ghostkey.apmlabs.dev/#windows-warning">how to check the file</a>.</p>
-        <div class="tabs" id="filter" role="group" aria-label="Show releases of"><button type="button" data-f="" aria-pressed="true">Everything</button><button type="button" data-f="ghostkey" aria-pressed="false">GhostKey</button><button type="button" data-f="usual" aria-pressed="false">Usual</button><button type="button" data-f="umbramail" aria-pressed="false">UmbraMail</button><button type="button" data-f="wake" aria-pressed="false">Wake</button></div>
+        <div class="tabs" id="filter" role="group" aria-label="Show releases of"><button type="button" data-f="" aria-pressed="true">Everything</button><button type="button" data-f="ghostkey" aria-pressed="false" translate="no">GhostKey</button><button type="button" data-f="usual" aria-pressed="false" translate="no">Usual</button><button type="button" data-f="umbramail" aria-pressed="false" translate="no">UmbraMail</button><button type="button" data-f="wake" aria-pressed="false" translate="no">Wake</button></div>
       </div>
       <div class="log">
-        <article id="wake-0.3.0">
-          <p class="when"><img src="/assets/wake.svg" alt="" width="40" height="40" /><b>Wake 0.3.0</b><br /><time datetime="2026-12-31">31 December 2026</time></p>
+        <article class="wakey" id="wake-0.3.0">
+          <p class="when"><img src="/assets/wake.svg" alt="" width="40" height="40" /><b><span translate="no">Wake</span> 0.3.0</b><br /><time datetime="2026-12-31">31 December 2026</time></p>
           <div>
             <h2>Free inboxes no longer end after seven days</h2>
-            <p>An inbox now accepts 100 events every month and stays while you use it. You can also write your own instructions for Dot, for example to sum up each order in one line. <a href="/wake/">See how Wake works</a>.</p>
+            <p>An inbox now accepts 100 events every month and stays while you use it. You can also write your own instructions for Dot, for example to sum up each order in one line. <a href="/wake/">See how <span translate="no">Wake</span> works</a>.</p>
           </div>
         </article>
-        <article id="wake-beta">
-          <p class="when"><img src="/assets/wake.svg" alt="" width="40" height="40" /><b>Wake beta</b><br /><time datetime="2026-12-31">31 December 2026</time></p>
+        <article class="wakey" id="wake-beta">
+          <p class="when"><img src="/assets/wake.svg" alt="" width="40" height="40" /><b><span translate="no">Wake</span> beta</b><br /><time datetime="2026-12-31">31 December 2026</time></p>
           <div>
-            <h2>Wake brings webhook tests to ChatGPT Dot</h2>
+            <h2><span translate="no">Wake</span> brings webhook tests to ChatGPT Dot</h2>
             <p>Connect an inbox to Dot to confirm test messages or classify sample feedback. <a href="/wake/">Watch the demo and see the setup guide</a>.</p>
           </div>
         </article>
-        <article id="usual-v0.2.1">
-          <p class="when"><img src="/assets/usual-icon.png" alt="" width="40" height="40" /><b>Usual v0.2.1</b><br /><time datetime="2026-12-27">27 December 2026</time></p>
+        <article class="usual" id="usual-v0.2.1">
+          <p class="when"><img src="/assets/usual-icon.png" alt="" width="40" height="40" /><b><span translate="no">Usual</span> v0.2.1</b><br /><time datetime="2026-12-27">27 December 2026</time></p>
           <div>
-            <h2>Usual v0.2.1 adds macOS and Linux builds, upgrade handoff, and offline update checks</h2>
+            <h2><span translate="no">Usual</span> v0.2.1 adds macOS and Linux builds, upgrade handoff, and offline update checks</h2>
             <p>Open-source desktop and CLI monitor that learns what each program normally uses on your computer and tells you when something is different.</p>
             <ul class="ticks">
               <li>Prebuilt archives for Windows (x64), macOS (Apple Silicon and Intel) and Linux (x64), built by GitHub Actions with verifiable attestations</li>
               <li>Running a newer version cleanly hands off from an older background recorder and keeps your history, baselines and settings</li>
               <li>Manual "Check for updates" button in Settings opens the release page in your browser. The binary itself still has zero networking code</li>
-              <li>Includes <code>usual-ctl</code> for terminal inspection and <code>--json</code> output</li>
+              <li>Includes <code translate="no">usual-ctl</code> for terminal inspection and <code translate="no">--json</code> output</li>
             </ul>
-            <p class="links"><a href="/usual/">Usual</a> <a href="https://github.com/apmlabsdev/usual/releases/tag/v0.2.1" target="_blank" rel="noopener">Download page</a> <a href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></p>
+            <p class="links"><a href="/usual/" translate="no">Usual</a> <a href="https://github.com/apmlabsdev/usual/releases/tag/v0.2.1" target="_blank" rel="noopener">Download page</a> <a href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.4.0">
@@ -95,7 +95,7 @@
           <li>If you use Neovim, click Update in Settings, Your editors. Other editors get the new kinds from the app</li>
           <li>The safe screen shows the main screen only, videos do not play in it, and it does not catch secrets in pictures, in apps that do not let their text be read, or passwords without a name next to them. In editors with the add-on, only what the add-on hides is hidden</li>
         </ul>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/#safe-screen">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.4.0" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/e0a9c3d854060f38330aad566db15af4ee6837d3fd9da7515d8f64ba4284e5c3" target="_blank" rel="noopener">VirusTotal scan</a></p>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/#safe-screen" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.4.0" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/e0a9c3d854060f38330aad566db15af4ee6837d3fd9da7515d8f64ba4284e5c3" target="_blank" rel="noopener">VirusTotal scan</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.3.1">
@@ -110,10 +110,10 @@
           <li>Neovim now hides private key blocks and your own rules. If you use Neovim, click Update in Settings, Your editors</li>
           <li>On macOS and Linux, the app no longer shows shortcuts and window covers that only work on Windows</li>
         </ul>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.3.1" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/c927c97542420d41b25f631e816202df0ba8d0b47d96cae995d0dff40283b25b" target="_blank" rel="noopener">VirusTotal scan</a></p>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.3.1" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/c927c97542420d41b25f631e816202df0ba8d0b47d96cae995d0dff40283b25b" target="_blank" rel="noopener">VirusTotal scan</a></p>
           </div>
         </article>
-        <article id="umbramail-v0.6.0">
+        <article class="umbra" id="umbramail-v0.6.0">
           <p class="when"><img src="/assets/umbramail-icon.png" alt="" width="40" height="40" /><b>UmbraMail v0.6.0</b><br /><time datetime="2026-12-27">27 December 2026</time></p>
           <div>
             <h2>UmbraMail v0.6.0 marks problem images right on the preview</h2>
@@ -126,10 +126,10 @@
           <li>Three demo emails to try before you open your own</li>
         </ul>
             <p>New versions reach the Chrome Web Store after Google reviews them, and Chrome then updates the extension by itself.</p>
-            <p class="links"><a href="/umbramail/">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
+            <p class="links"><a href="/umbramail/" translate="no">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
           </div>
         </article>
-        <article id="umbramail-v0.5.0">
+        <article class="umbra" id="umbramail-v0.5.0">
           <p class="when"><img src="/assets/umbramail-icon.png" alt="" width="40" height="40" /><b>UmbraMail v0.5.0</b><br /><time datetime="2026-12-23">23 December 2026</time></p>
           <div>
             <h2>UmbraMail v0.5.0 checks five dark email apps at once</h2>
@@ -140,7 +140,7 @@
           <li>The report shows light mode and all five email apps, explains the score, and prints in full</li>
           <li>Cleaner corners after removing a white box. The repairs are now called Outline, Remove box, Badge and CSS</li>
         </ul>
-            <p class="links"><a href="/umbramail/">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
+            <p class="links"><a href="/umbramail/" translate="no">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.2.3">
@@ -153,7 +153,7 @@
           <li>Your own rules now work in editors too, except in Neovim</li>
           <li>Still no network code, with public checksums</li>
         </ul>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.3" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/c64476c38036098206b9de0fcabd531d07f9d4b703720acd687bd323b843139c" target="_blank" rel="noopener">VirusTotal scan</a></p>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.3" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/c64476c38036098206b9de0fcabd531d07f9d4b703720acd687bd323b843139c" target="_blank" rel="noopener">VirusTotal scan</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.2.2">
@@ -166,7 +166,7 @@
           <li>A long file path no longer pushes buttons out of the Settings window</li>
           <li>Still no network code, with public checksums</li>
         </ul>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.2" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/17817617afb699aea273b0dd6a26094b2cfd12de9a364af8bccdfedd438437b9" target="_blank" rel="noopener">VirusTotal 0/54</a></p>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.2" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/17817617afb699aea273b0dd6a26094b2cfd12de9a364af8bccdfedd438437b9" target="_blank" rel="noopener">VirusTotal 0/54</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.2.1">
@@ -179,10 +179,10 @@
           <li>If you join without a microphone, turn On-Air on with one click</li>
           <li>Still no network code, with public checksums</li>
         </ul>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.1" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/3e35c5408c4d70c817c959f298cbbe97b8904e7fee609bc34e79d128e716fe78" target="_blank" rel="noopener">VirusTotal 0/68</a></p>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.1" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/3e35c5408c4d70c817c959f298cbbe97b8904e7fee609bc34e79d128e716fe78" target="_blank" rel="noopener">VirusTotal 0/68</a></p>
           </div>
         </article>
-        <article id="umbramail-v0.4.0">
+        <article class="umbra" id="umbramail-v0.4.0">
           <p class="when"><img src="/assets/umbramail-icon.png" alt="" width="40" height="40" /><b>UmbraMail v0.4.0</b><br /><time datetime="2026-12-20">20 December 2026</time></p>
           <div>
             <h2>UmbraMail v0.4.0 is on the Chrome Web Store</h2>
@@ -193,7 +193,7 @@
           <li>Checks the Gmail size limit of 102 KB, placeholder links and missing alt text, and exports a PDF report</li>
         </ul>
             <div class="pic duo" aria-hidden="true"><span><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></span><span class="dark fixed"><svg class="logo" viewBox="0 0 284 44" role="img" aria-label="Nordic Labs logo"><g><rect x="3" y="3" width="38" height="38" rx="9"/><text x="54" y="33" font-size="31" font-weight="800" textLength="226" lengthAdjust="spacingAndGlyphs">NORDIC LABS</text></g></svg></span></div>
-            <p class="links"><a href="/umbramail/">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
+            <p class="links"><a href="/umbramail/" translate="no">UmbraMail</a> <a href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Chrome Web Store</a></p>
           </div>
         </article>
         <article class="gk" id="ghostkey-v0.2.0">
@@ -204,11 +204,11 @@
             <ul class="ticks">
           <li>Covers common keys in VS Code, Cursor, Windsurf, JetBrains, Visual Studio and Neovim, without changing your files</li>
           <li>No network code, a clean VirusTotal scan (0 of 66) and public checksums</li>
-          <li>Install on macOS with Homebrew (<code>brew install --cask apmlabsdev/tap/ghostkey</code>)</li>
+          <li>Install on macOS with Homebrew (<code translate="no">brew install --cask apmlabsdev/tap/ghostkey</code>)</li>
           <li>Your license page keeps the key hidden until you ask for it, so it is safe to open on a call</li>
         </ul>
-            <div class="win pic" aria-hidden="true"><div class="env"><div data-n="1"><span><i>STRIPE_KEY</i>=<s class="mask">{{STRIPE_KEY_1}}</s></span></div><div data-n="2"><span><i>PORT</i>=4000</span></div></div></div>
-            <p class="links"><a href="https://ghostkey.apmlabs.dev/">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.0" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/fc6b3cb19b8f777e161930c2b2b7a8c734d5a44fc4a8c5bfe4b49b1873545bff" target="_blank" rel="noopener">VirusTotal 0/66</a></p>
+            <div class="win pic" aria-hidden="true"><div class="env" translate="no"><div data-n="1"><span><i>STRIPE_KEY</i>=<s class="mask" translate="no">{{STRIPE_KEY_1}}</s></span></div><div data-n="2"><span><i>PORT</i>=4000</span></div></div></div>
+            <p class="links"><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a> <a href="https://github.com/apmlabsdev/GhostKey-app/releases/tag/v0.2.0" target="_blank" rel="noopener">Download page</a> <a href="https://www.virustotal.com/gui/file/fc6b3cb19b8f777e161930c2b2b7a8c734d5a44fc4a8c5bfe4b49b1873545bff" target="_blank" rel="noopener">VirusTotal 0/66</a></p>
           </div>
         </article>
         <article>
@@ -223,8 +223,8 @@
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

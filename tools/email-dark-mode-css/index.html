@@ -76,26 +76,26 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <div class="id"><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
+        <a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a>
+        <a href="/usual/" translate="no">Usual</a>
+        <a href="/umbramail/" translate="no">UmbraMail</a>
+        <a href="/wake/" translate="no">Wake</a>
         <a href="/#free" aria-current="page">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="chapters tool">
       <div class="page-head">
         <h1>Email dark mode CSS support matrix &amp; generator</h1>
-        <p class="lead">Apple Mail and Outlook iOS honor <code>prefers-color-scheme</code>, Outlook.com uses <code>[data-ogsc]</code>, and Gmail mobile ignores dark mode CSS completely. Filter every major client below and generate a copy-ready stylesheet with live WCAG contrast checks.</p>
+        <p class="lead">Apple Mail and Outlook iOS honor <code translate="no">prefers-color-scheme</code>, Outlook.com uses <code translate="no">[data-ogsc]</code>, and Gmail mobile ignores dark mode CSS completely. Filter every major client below and generate a copy-ready stylesheet with live WCAG contrast checks.</p>
       </div>
 
-      <section aria-labelledby="matrix-h">
+      <section class="matrix" aria-labelledby="matrix-h">
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
           <h2 id="matrix-h">Client support matrix</h2>
           <div class="tabs" id="matrix-filter" role="group" aria-label="Filter email clients">
@@ -105,7 +105,7 @@
             <button type="button" data-f="logo" aria-pressed="false">High dark-logo risk</button>
           </div>
         </div>
-        <div class="scroll">
+        <div class="scroll sheetlike">
           <table class="stack" style="--label:150px">
             <thead>
               <tr>
@@ -124,9 +124,9 @@
 
       <section class="block" aria-labelledby="gen-h">
         <h2 id="gen-h">Dark mode email CSS generator</h2>
-        <p class="lead">Pick your dark mode palette. The code covers both <code>@media (prefers-color-scheme: dark)</code> and Outlook&rsquo;s <code>[data-ogsc]</code> / <code>[data-ogsb]</code> selectors.</p>
+        <p class="lead">Pick your dark mode palette. The code covers both <code translate="no">@media (prefers-color-scheme: dark)</code> and Outlook&rsquo;s <code translate="no">[data-ogsc]</code> / <code translate="no">[data-ogsb]</code> selectors.</p>
 
-        <div class="gen">
+        <div class="gen bench">
           <div>
             <div class="pickers">
               <label>Outer background<input type="color" id="c-bg" value="#121216" /></label>
@@ -159,7 +159,7 @@
           </div>
 
           <div class="code-box">
-            <pre><code id="css-out"></code></pre>
+            <pre translate="no"><code id="css-out" translate="no"></code></pre>
             <div class="row" style="margin-top:14px">
               <button class="btn small" type="button" id="copy-css">Copy HTML &amp; CSS</button>
             </div>
@@ -170,13 +170,13 @@
       <section class="block">
         <h2>What CSS cannot fix</h2>
         <div class="facts">
-          <div><h3>Gmail iOS &amp; Android</h3><p>Both mobile Gmail apps strip or ignore <code>prefers-color-scheme</code> and invert light backgrounds automatically. Keep body copy high-contrast and avoid pure <code>#000000</code> or <code>#ffffff</code> tricks that rely on CSS overrides.</p></div>
+          <div><h3>Gmail iOS &amp; Android</h3><p>Both mobile Gmail apps strip or ignore <code translate="no">prefers-color-scheme</code> and invert light backgrounds automatically. Keep body copy high-contrast and avoid pure <code translate="no">#000000</code> or <code translate="no">#ffffff</code> tricks that rely on CSS overrides.</p></div>
           <div><h3>Dark PNG logos</h3><p>Email clients invert backgrounds and text, never the pixels inside a PNG. If your dark logo disappears in dark mode, <a href="/tools/dark-mode-logo/">add a clean white outline to the PNG</a> so it works in every client, even ones that ignore CSS.</p></div>
           <div><h3>Related email tools</h3><p><a href="/tools/dark-mode-logo/">Fix a dark logo for dark mode</a> · <a href="/tools/email-check/">Check Gmail 102 KB clipping size</a> · <a href="/guides/logo-invisible-gmail-dark-mode/">Why logos vanish in Gmail dark mode</a> · <a href="/guides/outlook-dark-mode-email-background/">Fix Outlook dark mode backgrounds</a>.</p></div>
         </div>
       </section>
 
-      <section class="block pair">
+      <section class="block pair scene meet umbra">
         <div>
           <h2>Preview five dark inboxes in one click</h2>
           <p class="lead">UmbraMail is our free Chrome extension. Open any draft or campaign in your browser, simulate Gmail, Outlook and Apple Mail dark mode side by side, and fix invisible logos before you send.</p>
@@ -193,8 +193,8 @@
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

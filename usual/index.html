@@ -121,7 +121,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/usual/"><img src="/assets/usual-icon.png" alt="" width="34" height="34" />Usual</a><a class="by" href="/">by APM Labs</a></div>
+      <div class="id"><a class="brand" href="/usual/" translate="no"><img src="/assets/usual-icon.png" alt="" width="34" height="34" /><span translate="no">Usual</span></a><a class="by" href="/">by APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
         <a href="#how">How it works</a>
@@ -136,7 +136,7 @@
       <section class="hero">
         <div>
           <h1>Which app is slowing you down?</h1>
-          <p class="lead">Task Manager and Activity Monitor show what is big. Usual learns what each program normally uses on your machine and tells you, in plain words, when something uses more.</p>
+          <p class="lead">Task Manager and Activity Monitor show what is big. <span translate="no">Usual</span> learns what each program normally uses on your machine and tells you, in plain words, when something uses more.</p>
           <div class="row">
             <a class="btn" href="#install" data-win="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download, free</a>
             <a class="btn quiet" href="https://github.com/apmlabsdev/usual" target="_blank" rel="noopener">Source on GitHub</a>
@@ -173,7 +173,7 @@
       <section class="block pair scene" id="how">
         <div>
           <h2>Compares each app only with itself</h2>
-          <p>Your render took 30 minutes last week and takes 55 today. Usual sits in your system tray, records minute averages, and builds a 14-day baseline on your computer.</p>
+          <p>Your render took 30 minutes last week and takes 55 today. <span translate="no">Usual</span> sits in your system tray, records minute averages, and builds a 14-day baseline on your computer.</p>
           <ul class="ticks" style="margin-top:20px">
             <li><b>Apps, not 300 processes.</b> Chrome tabs and helpers are one line, with paths and publishers one click away.</li>
             <li><b>Plain English.</b> It says what a cryptic background process does.</li>
@@ -188,8 +188,8 @@
         <div>
           <h2>Desktop window and terminal CLI</h2>
           <p>Filter by processor, memory, files, graphics or video memory: now, over the last hour, or over 24 hours. You can still see what slowed down a finished export.</p>
-          <p>Every feature also works from the terminal through <code>usual-ctl</code>, with optional <code>--json</code> output for scripts and status bars:</p>
-          <pre style="margin-top:16px"><code>usual-ctl state --json
+          <p>Every feature also works from the terminal through <code translate="no">usual-ctl</code>, with optional <code translate="no">--json</code> output for scripts and status bars:</p>
+          <pre style="margin-top:16px" translate="no"><code translate="no">usual-ctl state --json
 usual-ctl apps day memory
 usual-ctl history chrome memory day
 usual-ctl summary</code></pre>
@@ -199,12 +199,12 @@ usual-ctl summary</code></pre>
 
       <section class="block" id="offline">
         <h2>It never connects to the internet</h2>
-        <div class="scene zero"><b>0</b><p>network connections opened by Usual. <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">An automated test</a> fails on Windows, macOS and Linux if any networking code appears.</p></div>
+        <div class="scene zero"><b>0</b><p>network connections opened by <span translate="no">Usual</span>. <a href="https://github.com/apmlabsdev/usual/blob/main/tests/offline.rs" target="_blank" rel="noopener">An automated test</a> fails on Windows, macOS and Linux if any networking code appears.</p></div>
         <div class="facts">
-          <div><h3>Reads connections, opens none</h3><p>Usual reads the connection table your OS already maintains so it can ask about unsigned apps connected online. It opens no connections itself and saves no addresses.</p></div>
+          <div><h3>Reads connections, opens none</h3><p><span translate="no">Usual</span> reads the connection table your OS already maintains so it can ask about unsigned apps connected online. It opens no connections itself and saves no addresses.</p></div>
           <div><h3>Local history only</h3><p>Keeps minute detail for up to 2 days and daily summaries for 14 days in your local user folder. No window titles, no command lines, and one button deletes everything.</p></div>
           <div><h3>Verifiable builds</h3><div style="min-width:0"><p>Every release archive is built by GitHub Actions directly from the MIT repository. Verify any archive before opening it:</p>
-            <div class="cmd"><pre tabindex="0"><code id="attest">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div></div>
+            <div class="cmd"><pre tabindex="0" translate="no"><code id="attest" translate="no">gh attestation verify usual-windows-x64.zip --repo apmlabsdev/usual</code></pre><button class="btn small quiet" type="button" data-copy="attest">Copy</button></div></div>
           </div>
         </div>
       </section>
@@ -213,20 +213,20 @@ usual-ctl summary</code></pre>
         <h2>Install without admin rights</h2>
         <p class="lead">Unzip it anywhere and open it. No installer, no account.</p>
         <ul class="facts gets">
-          <li><h3>Windows</h3><p>64-bit. Unzip it and open <code>usual.exe</code>.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download for Windows</a></p></li>
+          <li><h3>Windows</h3><p>64-bit. Unzip it and open <code translate="no">usual.exe</code>.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-windows-x64.zip" data-desk="https://apmlabs.dev/usual/">Download for Windows</a></p></li>
           <li><h3>macOS</h3><p>Choose the build for your chip.</p><p class="row"><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-arm64.tar.gz" data-desk="https://apmlabs.dev/usual/">Apple Silicon</a><a class="btn small quiet" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-macos-x64.tar.gz" data-desk="https://apmlabs.dev/usual/">Intel</a></p></li>
-          <li><h3>Linux</h3><p>64-bit, as a <code>.tar.gz</code> archive.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-linux-x64.tar.gz" data-desk="https://apmlabs.dev/usual/">Download for Linux</a></p></li>
+          <li><h3>Linux</h3><p>64-bit, as a <code translate="no">.tar.gz</code> archive.</p><p><a class="btn small" href="https://github.com/apmlabsdev/usual/releases/latest/download/usual-linux-x64.tar.gz" data-desk="https://apmlabs.dev/usual/">Download for Linux</a></p></li>
         </ul>
-        <p class="note" style="margin-top:24px">The files are not signed yet, so Windows or macOS may warn you the first time. You can check the build with the command above, or build it yourself with <code style="white-space:nowrap">cargo build --release</code>.</p>
+        <p class="note" style="margin-top:24px">The files are not signed yet, so Windows or macOS may warn you the first time. You can check the build with the command above, or build it yourself with <code style="white-space:nowrap" translate="no">cargo build --release</code>.</p>
       </section>
 
       <section class="block pair scene" id="describe">
         <div>
           <h2>Describe an app, no code needed</h2>
-          <p>Most people do not know what <code>RuntimeBroker.exe</code>, <code>mds_stores</code>, or <code>pipewire</code> is. Each app explanation in Usual is a tiny TOML file in the public <a href="https://github.com/apmlabsdev/usual/tree/main/processes" target="_blank" rel="noopener"><code>processes/</code></a> folder.</p>
+          <p>Most people do not know what <code translate="no">RuntimeBroker.exe</code>, <code translate="no">mds_stores</code>, or <code translate="no">pipewire</code> is. Each app explanation in <span translate="no">Usual</span> is a tiny TOML file in the public <a href="https://github.com/apmlabsdev/usual/tree/main/processes" target="_blank" rel="noopener"><code translate="no">processes/</code></a> folder.</p>
         </div>
         <div>
-          <pre style="margin-top:16px"><code>match = ["OneDrive.exe"]
+          <pre style="margin-top:16px" translate="no"><code translate="no">match = ["OneDrive.exe"]
 name = "OneDrive"
 maker = "Microsoft"
 what = "Keeps your files in step with Microsoft's cloud."
@@ -240,19 +240,19 @@ busy = "While many or large files sync."</code></pre>
         <div class="faq">
           <details open>
             <summary>Why do I not see "usually" numbers on day one?</summary>
-            <p>Usual needs at least 3 earlier days with recorded data before it compares an app against its baseline. Until then, it shows current, last-hour and 24-hour resource use so you still have a clear view.</p>
+            <p><span translate="no">Usual</span> needs at least 3 earlier days with recorded data before it compares an app against its baseline. Until then, it shows current, last-hour and 24-hour resource use so you still have a clear view.</p>
           </details>
           <details>
-            <summary>What does Usual not do?</summary>
+            <summary><span>What does <span translate="no">Usual</span> not do?</span></summary>
             <p>It is not an antivirus and never labels a file as safe or malicious. It does not kill processes, "optimize" RAM, or read CPU temperature (which would require a driver). When it finds no unusual resource spike, it tells you honestly.</p>
           </details>
           <details>
             <summary>How do updates and uninstalling work if it is offline?</summary>
-            <p>Usual never updates itself. When you want to check for a new version, Settings opens the release page in your browser. Running a new version hands off cleanly and keeps your local history. To remove it, press Delete history in Settings, quit the app, and delete the folder.</p>
+            <p><span translate="no">Usual</span> never updates itself. When you want to check for a new version, Settings opens the release page in your browser. Running a new version hands off cleanly and keeps your local history. To remove it, press Delete history in Settings, quit the app, and delete the folder.</p>
           </details>
           <details>
-            <summary>Why is Usual free and open source?</summary>
-            <p>Usual is published under the MIT license by APM Labs. Anyone can inspect the code, verify that it never talks to the internet, build it from source, or add plain-English descriptions for confusing processes.</p>
+            <summary><span>Why is <span translate="no">Usual</span> free and open source?</span></summary>
+            <p><span translate="no">Usual</span> is published under the MIT license by APM Labs. Anyone can inspect the code, verify that it never talks to the internet, build it from source, or add plain-English descriptions for confusing processes.</p>
           </details>
         </div>
       </section>
@@ -265,8 +265,8 @@ busy = "While many or large files sync."</code></pre>
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>

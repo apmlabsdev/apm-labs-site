@@ -83,22 +83,29 @@
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
-      <div class="id"><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
+      <div class="id"><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a></div>
       <button class="menu btn quiet" type="button" popovertarget="nav">Menu</button>
       <nav id="nav" popover aria-label="Main">
-        <a href="https://ghostkey.apmlabs.dev/">GhostKey</a>
-        <a href="/usual/">Usual</a>
-        <a href="/umbramail/">UmbraMail</a>
-        <a href="/wake/">Wake</a>
+        <a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a>
+        <a href="/usual/" translate="no">Usual</a>
+        <a href="/umbramail/" translate="no">UmbraMail</a>
+        <a href="/wake/" translate="no">Wake</a>
         <a href="/#free">Free tools</a>
         <a href="/changelog/" class="wide">Changelog</a>
         <a href="/contact/" class="wide">Contact</a>
       </nav>
     </header>
 
-    <main id="main" class="prose">
-      <h1>Email backgrounds in Outlook dark mode</h1>
-      <p class="lead" style="margin:0 0 16px">Outlook dark mode does two things that surprise people: some emails stay white, and others change colors that nobody asked it to change. Here is how to switch the background when you read an email, and how to control it when you send one.</p>
+    <main id="main" class="guide">
+      <header class="intro scene">
+        <div><h1>Email backgrounds in Outlook dark mode</h1><p class="lead">Outlook dark mode does two things that surprise people: some emails stay white, and others change colors that nobody asked it to change. Here is how to switch the background when you read an email, and how to control it when you send one.</p></div>
+        <div class="look" aria-hidden="true"><small>Your email</small><div class="plain" translate="no"><i>background</i>: #eef3fb</div><small>In Outlook.com dark mode, with your own color</small><div class="plain" translate="no"><i>[data-ogsb]</i> .card {
+  background-color: #16243a !important;
+}</div></div>
+      </header>
+      <div class="prose">
+      
+      
 
       <nav class="toc" aria-label="On this page">
         <b>On this page</b>
@@ -127,8 +134,8 @@
       <p>Check that every text can be read if its background turns dark. Avoid dark text on top of a picture, because the text can change and the picture will not.</p>
 
       <h3>2. Set your own dark colors in Outlook.com</h3>
-      <p>When Outlook.com changes a background it adds <code>data-ogsb</code> to that element, and for a text color it adds <code>data-ogsc</code>. You can use them in your CSS:</p>
-      <pre id="css"><code>&lt;style&gt;
+      <p>When Outlook.com changes a background it adds <code translate="no">data-ogsb</code> to that element, and for a text color it adds <code translate="no">data-ogsc</code>. You can use them in your CSS:</p>
+      <pre id="css" translate="no"><code translate="no">&lt;style&gt;
   /* Apple Mail and others */
   @media (prefers-color-scheme: dark) {
     .card { background-color: #16243a !important; }
@@ -145,14 +152,14 @@
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
       <p class="row" style="margin-top:14px"><button class="btn quiet small" type="button" data-copy="css">Copy the example</button></p>
-      <p><strong>Why the outer <code>div</code>:</strong> the attribute is added to the element that changed, and the rule looks for <code>.card</code> inside it. A white outer background gives Outlook.com something to change. The method was described by <a href="https://www.hteumeuleu.com/2021/emails-react-outlook-com-dark-mode/">Hteumeuleu</a>.</p>
-      <p><strong>Drawback:</strong> Microsoft does not document these attributes, so they can change. Some email editors remove <code>&lt;style&gt;</code> blocks.</p>
+      <p><strong>Why the outer <code translate="no">div</code>:</strong> the attribute is added to the element that changed, and the rule looks for <code translate="no">.card</code> inside it. A white outer background gives Outlook.com something to change. The method was described by <a href="https://www.hteumeuleu.com/2021/emails-react-outlook-com-dark-mode/">Hteumeuleu</a>.</p>
+      <p><strong>Drawback:</strong> Microsoft does not document these attributes, so they can change. Some email editors remove <code translate="no">&lt;style&gt;</code> blocks.</p>
 
       <h3>3. Give logos and pictures a safe edge</h3>
       <p>A dark logo with a clear background needs a light outline. You can <a href="/tools/dark-mode-logo/">add a white outline to a PNG here</a>, free and in your browser.</p>
 
       <h2 id="classic">Classic Outlook for Windows</h2>
-      <p>With the Black theme, classic Outlook also changes backgrounds and text colors, but it ignores both <code>prefers-color-scheme</code> and the attributes above. You cannot give it separate dark colors in this way. Choose colors that still work after the change, and use the logo outline.</p>
+      <p>With the Black theme, classic Outlook also changes backgrounds and text colors, but it ignores both <code translate="no">prefers-color-scheme</code> and the attributes above. You cannot give it separate dark colors in this way. Choose colors that still work after the change, and use the logo outline.</p>
 
       <h2 id="test">How to test it</h2>
       <ol>
@@ -161,13 +168,16 @@
         <li>If your readers use classic Outlook, look at it there too, with the Black theme.</li>
       </ol>
       <p>To catch most problems before that, UmbraMail shows an email the way five inboxes may show it in dark mode, inside Chrome. It is a simulation, so keep the real test as the last step. UmbraMail is free, and made by APM Labs, who also wrote this page.</p>
-      <p class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a> <a class="btn quiet" href="/tools/email-dark-mode-css/">Dark mode CSS generator</a> <a class="btn quiet" href="/tools/email-check/">Check email size</a></p>
+      
       <p class="note">Checked on 29 December 2026. Related: <a href="/guides/logo-invisible-gmail-dark-mode/">why your logo is invisible in Gmail dark mode</a> · <a href="/tools/email-dark-mode-css/">email dark mode CSS support matrix</a>.</p>
+    
+      </div>
+      <section class="close scene umbra"><img src="/assets/umbramail-icon.png" alt="" width="72" height="72" loading="lazy" /><h2>See it dark before you send</h2><p class="lead">UmbraMail shows an email the way five inboxes may show it in dark mode, inside Chrome. Free, with no account.</p><div class="row"><a class="btn" href="https://chromewebstore.google.com/detail/fapmnkjinngamaaomeiofcflbmjmjkhc" target="_blank" rel="noopener">Add to Chrome, free</a><a class="btn quiet" href="/tools/email-dark-mode-css/">Dark mode CSS generator</a><a class="btn quiet" href="/tools/email-check/">Check email size</a></div></section>
     </main>
 
     <footer class="foot cols">
-      <div><a class="brand" href="/"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
-      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/">GhostKey</a><a href="/usual/">Usual</a><a href="/umbramail/">UmbraMail</a><a href="/wake/">Wake</a></nav>
+      <div><a class="brand" href="/" translate="no"><img src="/favicon-96.png" alt="" width="34" height="34" />APM Labs</a><p>&copy; 2026 APM Labs</p><p><a href="https://www.youtube.com/@APMLabs_gg" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@apm.labs" target="_blank" rel="noopener">TikTok</a></p></div>
+      <nav aria-label="Products"><b>Products</b><a href="https://ghostkey.apmlabs.dev/" translate="no">GhostKey</a><a href="/usual/" translate="no">Usual</a><a href="/umbramail/" translate="no">UmbraMail</a><a href="/wake/" translate="no">Wake</a></nav>
       <nav aria-label="Free tools"><b>Free tools</b><a href="/tools/dark-mode-logo/">Logo fixer</a><a href="/tools/email-check/">Email size check</a><a href="/tools/email-dark-mode-css/">Email dark mode CSS</a><a href="/tools/env-example/">.env.example generator</a><a href="https://ghostkey.apmlabs.dev/mask">Mask keys</a></nav>
       <nav aria-label="Help"><b>Help</b><a href="/changelog/">Changelog</a><a href="/guides/logo-invisible-gmail-dark-mode/">Dark mode logo guide</a><a href="/guides/outlook-dark-mode-email-background/">Outlook dark mode guide</a><a href="/contact/">Contact</a><a href="https://legal.apmlabs.dev/">Privacy and terms</a></nav>
     </footer>
